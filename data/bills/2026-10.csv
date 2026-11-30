@@ -1839,8 +1839,8 @@ Shiloh,Shiloh,"Rosenbaum Realty Group","43007: Convenience Fee Income",,"Conveni
 "455 West Kelso Street","T25-030 17 - 455 W Kelso St #140","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$31.75,10-05-2026,Yes
 "455 West Kelso Street","T25-030 17 - 455 W Kelso St #140","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 10/2026",$12.38,10-05-2026,Yes
 "455 West Kelso Street","T25-030 17 - 455 W Kelso St #140","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 10/2026",$75.00,10-05-2026,Yes
-"T25-061 - 2730 N East Gate Dr #1","T25-061 - 2730 N East Gate Dr #1","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$111.60,10-05-2026,Yes
-"T25-061 - 2730 N East Gate Dr #1","T25-061 - 2730 N East Gate Dr #1","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 10/2026",$3.25,10-05-2026,Yes
+"T25-061 - 2730 N Eastgate Dr #1","T25-061 - 2730 N Eastgate Dr #1","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$111.60,10-05-2026,Yes
+"T25-061 - 2730 N Eastgate Dr #1","T25-061 - 2730 N Eastgate Dr #1","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 10/2026",$3.25,10-05-2026,Yes
 "1925 W Village Dr Units 1-4","1925 W Village Dr Unit 1","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$56.00,10-05-2026,Yes
 "1925 W Village Dr Units 1-4","1925 W Village Dr Unit 1","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 10/2026",$3.25,10-05-2026,Yes
 "15793 W Papago","15793 W Papago","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$164.00,10-05-2026,Yes
@@ -2267,8 +2267,8 @@ Weber,1335NMary,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 10/2
 "4255 E Marshall Ave","4255 E Marshall Ave","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 10/2026",$3.25,10-05-2026,Yes
 "489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$11.72,10-05-2026,Yes
 "489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 10/2026",$51.50,10-05-2026,Yes
-"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 10/2026",$85.00,10-05-2026,No
-"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 10/2026",$75.00,10-05-2026,No
+"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 10/2026",$85.00,10-05-2026,Yes
+"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 10/2026",$75.00,10-05-2026,Yes
 "T26-025 - 1145 E 12th st","T26-025 - 1145 E 12th st","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 10/2026",$3.25,10-05-2026,Yes
 "14741 W Lucas Lane","14741 W Lucas Lane","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$159.60,10-05-2026,Yes
 "14741 W Lucas Lane","14741 W Lucas Lane","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 10/2026",$39.90,10-05-2026,Yes
@@ -3604,7 +3604,7 @@ Allen,"320 S Allen","Rosenbaum Realty Group","43007: Convenience Fee Income",,"C
 "644 S Mesa Dr",656,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$54.60,10-14-2026,Yes
 "644 S Mesa Dr",656,"Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 10/2026",$90.00,10-14-2026,Yes
 "4711 S Newport St","4711 S Newport St","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 10/2026",$75.00,10-14-2026,Yes
-"3333 W 8th",,"Graham County Electric Cooperative","59501: Electric Utility Expense",,"Electric Service",$959.06,10-07-2026,Yes
+"3333 W 8th",,"Graham County Electric Cooperative","59501: Electric Utility Expense","2822003 10/26","Electric Service",$959.06,10-07-2026,Yes
 "3333 W 8th","3333 W. 8th St. - Laundry","Graham County Electric Cooperative","59501: Electric Utility Expense",2822004,"2822004 10/26",$100.18,10-07-2026,Yes
 "3333 W 8th",,"Graham County Electric Cooperative","59501: Electric Utility Expense",,"2822005 10/26",$770.98,10-07-2026,Yes
 "3333 W 8th",,"Graham County Electric Cooperative","59501: Electric Utility Expense",2822006,"2822006 10/26",$479.14,10-07-2026,Yes
@@ -3707,7 +3707,7 @@ Allen,"320 S Allen","Rosenbaum Realty Group","43007: Convenience Fee Income",,"C
 "T25-072 - 5656 32nd","T25-072 - 5656 32nd","Repair Masters","52500: Electrical Expense",1250219,"Parts and Materials, Electrical outlet not grounded - Remove the outlet check for any ground if possible wire, nothing found, it's an old house with no ground, I went outside to the breaker panel, and noticed a ground wire grounded, I went and bought a GFCI outlet coded from ungrounded power supply, installed it and check and explain to tenant about it, completed pictures submitted.",$254.36,10-15-2026,Yes
 ,,SRP,"59501: Electric Utility Expense","627-560-105 10/26","627-560-105 10/26",$52.95,10-05-2026,Yes
 "553 W Rio Salado Pkwy","Unit 201",SRP,"59501: Electric Utility Expense","611-120-102 10/26","611-120-102 10/26",$82.15,10-06-2026,Yes
-"4830 N 73Rd St Unit 10","4830 N 73Rd St Unit 10",SRP,"59501: Electric Utility Expense",049-959-001,"049-959-001 10/26",$25.62,10-06-2026,Yes
+"4830 N 73rd St Unit 10","4830 N 73rd St Unit 10",SRP,"59501: Electric Utility Expense",049-959-001,"049-959-001 10/26",$25.62,10-06-2026,Yes
 Allen,"322 S Allen",SRP,"59501: Electric Utility Expense","723-520-109 10/26","723-520-109 10/26",$188.00,10-06-2026,Yes
 "465 W Ivyglen St Building 6","Unit 112",SRP,"59501: Electric Utility Expense","964-310-109 10/26","964-310-109 10/26",$46.54,10-06-2026,Yes
 "1631 West Cocopah Street","1631 West Cocopah Street",APS,"59501: Electric Utility Expense","5601155871 10/26","5601155871 10/26",$26.12,10-02-2026,Yes
@@ -3727,7 +3727,7 @@ Allen,"322 S Allen",SRP,"59501: Electric Utility Expense","723-520-109 10/26","7
 "702 W Simmons Rd",,"Repair Masters","54000: General Construction Expense",1250193,"Parts and Materials, Broken fence - Arrive unit and inspected the issue, the whole set of fence was completely broken, measured and bought a 6ftx8ft fence , removed old fence, clean up the area and installed new fence, reinforced it by x2 brackets I installed from the back for more support and hold, screwed it with 3 inch wood Deck screws, completed pictures submitted.",$202.19,10-16-2026,Yes
 "770 N Dodge","T25-001 31 - 770 N Dodge Ave Apt 31","Repair Masters","58000: Plumbing Expense",1250187,"Toilet overflow - Arrive unit, unclogged toilet, water by 65.00 the kitchen, hallway, living room, bathroom, moped sanitized the floor, while cleaning out the water from the toilet, used tylex Clorox, tenant was present and satisfied, pictures submitted",$73.45,10-16-2026,Yes
 "T25-058 - 2203 Honeysuckle","T25-058 - 2203 Honeysuckle","Repair Masters","52500: Electrical Expense",1250189,"Parts and Materials, Outlets not working, skylight leaking, mold inside the bathroom Wall and ceiling, check for termite",$227.86,10-16-2026,Yes
-"T25-061 - 2730 N East Gate Dr #1","T25-061 - 2730 N East Gate Dr #1","Repair Masters","54000: General Construction Expense",1250149,"Parts and Materials, Mailbox pole - Arrive unit and inspected the issue, measured and went to home Depot for supplies needed, bought a mailbox galvanized pole, 1 bag of pole cement setting, dig out, a foot and half to install new post and pour cement set level it and set it flush, after a while is drying, installed the mailbox on top with new set of bolts and nuts, completed pictures submitted.",$374.27,10-16-2026,Yes
+"T25-061 - 2730 N Eastgate Dr #1","T25-061 - 2730 N Eastgate Dr #1","Repair Masters","54000: General Construction Expense",1250149,"Parts and Materials, Mailbox pole - Arrive unit and inspected the issue, measured and went to home Depot for supplies needed, bought a mailbox galvanized pole, 1 bag of pole cement setting, dig out, a foot and half to install new post and pour cement set level it and set it flush, after a while is drying, installed the mailbox on top with new set of bolts and nuts, completed pictures submitted.",$374.27,10-16-2026,Yes
 "Boulder AJ","10550 (A)",SRP,"59501: Electric Utility Expense","956-148-000 10/26","956-148-000 10/26",$255.79,10-13-2026,Yes
 Fairfield,"409 E Fairfield St Apt B","Repair Masters","50252: AC General Repairs Exp",1250144,"Ac pipe issue - Looks like someone tried gluing it in place but the glue wasn't meant for metal and that pipe is meant to be easily removed. There was a set screw hole where the pipe attaches to the AC.",$96.90,10-16-2026,Yes
 "414-416 E 9th St","T25-038 2 - 416 E 9th St","City of Tucson","59504: Trash Utility Expense","1339999-42502 9/26 & 10/26","1339999-42502 10/26",$28.20,10-09-2026,Yes
@@ -4027,7 +4027,7 @@ Hall,"430 N Hall Apt C","Rosenbaum Realty Group","43007: Convenience Fee Income"
 "2415 W Plata Ave","2415 W Plata Ave","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 10/2026",$347.50,10-23-2026,Yes
 "2415 W Plata Ave","2415 W Plata Ave","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 10/2026",$85.00,10-23-2026,Yes
 "2415 W Plata Ave","2415 W Plata Ave","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 10/2026",$75.00,10-23-2026,Yes
-"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$170.94,10-23-2026,No
+"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$170.94,10-23-2026,Yes
 "410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 10/2026",$10.48,10-23-2026,Yes
 "410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 10/2026",$180.00,10-23-2026,Yes
 "410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 10/2026",$75.00,10-23-2026,Yes
@@ -4104,7 +4104,7 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "756 E. Granada Avenue","756 E. Granada Avenue",SRP,"59501: Electric Utility Expense","290-570-106 10/26","290-570-106 10/26",$113.03,10-22-2026,Yes
 "3860 E. Jude Lane","3860 E. Jude Lane",SRP,"59501: Electric Utility Expense","301-720-107 10/26","301-720-107 10/26",$389.40,10-21-2026,Yes
 "10th ave AJ",,SRP,"59501: Electric Utility Expense",829-934-005,"829-934-005 10/26",$34.64,10-22-2026,Yes
-"455 West Kelso Street","T25-030 14 - 455 W Kelso St #137","Repair Masters","58000: Plumbing Expense",1250085,"Parts and Materials, Parts and Materials, Water leak - Water leak from upstairs unit , Went to unit 237 and inspected the the toilet and shower, notice the overflow cap was facing up the shower head, the spout was spraying all over , wasn't functioning, causing water to get thru the overflow cap opening causing a leak downstairs, I installed new spout and caulk around the overflow cap, installed it correctly, and open shower knob for testing if water was still leaking downstairs unit 137, for 15 minutes, no leaks detected I cleaned out area and taped mesh it and mud it, texture it, check dishwasher leak, was the Pvc pipes, had to removed the sink PVC pipes and",$362.21,10-26-2026,Yes
+"455 West Kelso Street","T25-030 14 - 455 W Kelso St #137","Repair Masters","58000: Plumbing Expense",1250085,"Repair water leak",$362.21,10-26-2026,Yes
 "6446 E Alder",,"City of Mesa","59506: Water Utility Expense",991150-186846,"991150-186846 10/26",$93.56,10-01-2026,Yes
 "6446 E Alder",,"City of Mesa","59503: Sewer Utility Expense",991150-186846,"991150-186846 10/26",$85.05,10-01-2026,Yes
 "6446 E Alder",,"City of Mesa","59504: Trash Utility Expense",991150-186846,"991150-186846 10/26",$151.28,10-01-2026,Yes
@@ -4121,8 +4121,8 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "533 W Guadalupe Rd Unit 1067","533 W Guadalupe Rd Unit 1067","Rosenbaum Realty Group","6600: Vendor Markup Expense",1257369,"Markup: Clogged Condensate Line",$29.90,10-26-2026,Yes
 "312 E Vine Cir",101,"Edge Plumbing LLC","58006: Toilet repair Exp",1257367,"Leak Detection and Laundry Bib Repairs",$684.00,10-26-2026,Yes
 "312 E Vine Cir",101,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1257367,"Markup: Leak Detection and Laundry Bib Repairs",$68.40,10-26-2026,Yes
-"T25-037 2 - 4650 East 17th Street",,"Tucson Appliance Co.","50750: Appliance Expense",1257538,"White - 17.6 Cu. Ft. Top Freezer Refrigerator, White - 20-inch Gas Range with Compact Oven Capacity, RET - 5/8 GAS FLEX - RANGE, install of gas range . Tucson appliance company CANNOT make any custom cutting or fabrication to make unit fit., Sales Tax 8.7% $114.84","$1,509.74",10-26-2026,Yes
-"T25-037 2 - 4650 East 17th Street",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1257538,"Markup: White - 17.6 Cu. Ft. Top Freezer Refrigerator, White - 20-inch Gas Range with Compact Oven Capacity, RET - 5/8 GAS FLEX - RANGE, install of gas range . Tucson appliance company CANNOT make any custom cutting or fabrication to make unit fit., Sales Tax 8.7% $114.84",$150.97,10-26-2026,Yes
+"T25-037 2 - 4650 East 17th Street",,"Tucson Appliance Co.","50750: Appliance Expense",1257538,"White - 17.6 Cu. Ft. Top Freezer Refrigerator, White - 20-inch Gas Range","$1,509.74",10-26-2026,Yes
+"T25-037 2 - 4650 East 17th Street",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1257538,"Markup: White - 17.6 Cu. Ft. Top Freezer Refrigerator, White - 20-inch Gas Range",$150.97,10-26-2026,Yes
 "2030 W Carson Rd","2030 W Carson Rd","Repair Masters","54011: Pool Maintenance/Repair",1257326,"Pool Filter Cleaning",$147.29,10-26-2026,No
 "38095 W Cannataro Ln","38095 W Cannataro Ln","Tropical Air","50252: AC General Repairs Exp",1257297,"Service Call",$100.00,10-26-2026,Yes
 "38095 W Cannataro Ln","38095 W Cannataro Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1257297,"Markup: Service Call",$10.00,10-26-2026,Yes
@@ -4138,7 +4138,7 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "1324 N Farrell Court",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1257630,"Markup: Office Cleaning",$17.50,10-26-2026,Yes
 "9230 N. 6th St.","9230 N 6th St Apt 1","Tropical Air","50252: AC General Repairs Exp",1257569,"AC: Electrical Repairs",$210.00,10-26-2026,Yes
 "9230 N. 6th St.","9230 N 6th St Apt 1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1257569,"Markup: AC: Electrical Repairs",$21.00,10-26-2026,Yes
-"1250 S Palm","1250 S Palm","Valley Pool Service","54011: Pool Maintenance/Repair",1257640,"Bill for Monthly Pool Service",$160.00,10-26-2026,Yes
+"1250 S Palm","1250 S Palm","Valley Pool Service","54011: Pool Maintenance/Repair",1257640,10/2026,$160.00,10-26-2026,Yes
 "1250 S Palm","1250 S Palm","Rosenbaum Realty Group","6600: Vendor Markup Expense",1257640,"Markup: Bill for Monthly Pool Service",$32.00,10-26-2026,Yes
 "11001 Carousel","11001 W Carousel Dr Unit B","Plumb Vine","58001: General Plumbing Exp",1257646,"Bill for Water Damage Leak On The Ceiling",$314.00,10-26-2026,Yes
 "11001 Carousel","11001 W Carousel Dr Unit B","Rosenbaum Realty Group","6600: Vendor Markup Expense",1257646,"Markup: Bill for Water Damage Leak On The Ceiling",$62.80,10-26-2026,Yes
@@ -4147,9 +4147,9 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "733 Morris Cir",2,"Affordable Appliance Repair","50759: Appliance service call",1257653,"Refrigerator - service call",$89.00,10-26-2026,Yes
 "733 Morris Cir",2,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1257653,"Markup: Refrigerator - service call",$17.80,10-26-2026,Yes
 "15237 S Moon Valley Rd",,"Repair Masters","52000: Doors Expense",1253009,"Parts and Materials, Install New Door Handle",$148.63,10-26-2026,Yes
-"1702 W Shangri La Rd",,"Repair Masters","59750: Window Expense",1256147,"Parts and Materials, Parts and Materials, Board windows - 6 windows were broken. 5 needed boarding up. One had a chip taken out and should be replaced but it's not cracked or missing enough glass that it will affect anything at the moment",$369.17,10-26-2026,Yes
-"1250 S Palm","1250 S Palm","Repair Masters","58011: Garbage disposal Exp",1256138,"Garbage disposal - I cleared out the garbage disposal. The garbage disposal was jammed with food. I also tightened up their cabinet door on the sink base cabinet because they were loose.",$96.90,10-26-2026,Yes
-"1702 W Shangri La Rd","1702 W Shangri La Rd Unit 2","Repair Masters","58000: Plumbing Expense",1256143,"Leak - Could not locate a leak in the kitchen. Found a leak in the bathroom though. Tightened everything down and this corrected the issue",$96.90,10-26-2026,Yes
+"1702 W Shangri La Rd",,"Repair Masters","59750: Window Expense",1256147,"Boarding up 5  windows",$369.17,10-26-2026,Yes
+"1250 S Palm","1250 S Palm","Repair Masters","58011: Garbage disposal Exp",1256138,"Garbage Disposal service call",$96.90,10-26-2026,Yes
+"1702 W Shangri La Rd","1702 W Shangri La Rd Unit 2","Repair Masters","58000: Plumbing Expense",1256143,Leak,$96.90,10-26-2026,Yes
 "770 N Dodge",,"City of Tucson","59506: Water Utility Expense",1393947-119028,"1393947-119028 10/26",$767.12,10-02-2026,Yes
 "770 N Dodge",,"City of Tucson","59503: Sewer Utility Expense",1393947-119028,"1393947-119028 10/26",$416.74,10-02-2026,Yes
 "770 N Dodge",,"City of Tucson","59504: Trash Utility Expense",1393947-119028,"1393947-119028 10/26",$92.15,10-02-2026,Yes
@@ -4219,8 +4219,8 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "15237 S Moon Valley Rd","15237 S Moon Valley Rd Unit B","Rosenbaum Realty Group","6600: Vendor Markup Expense",1259836,"Markup: Bill for Backflow Test",$35.00,10-28-2026,Yes
 "3333 W 8th",,"JSS Remodeling LLC","54015: Drywall",1259880,"Drywall patch/ secure fan",$600.00,10-28-2026,Yes
 "3333 W 8th",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1259880,"Markup: Drywall patch/ secure fan",$120.00,10-28-2026,Yes
-"735 S Stardust Ln","735 S Stardust Ln","Schlink Plumbing","58000: Plumbing Expense",1259908,"Toilets backing up, Main sewer backup",$395.00,10-28-2026,Yes
-"735 S Stardust Ln","735 S Stardust Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1259908,"Markup: Toilets backing up, Main sewer backup",$79.00,10-28-2026,Yes
+"735 S Stardust Ln","735 S Stardust Ln","Schlink Plumbing","58000: Plumbing Expense",1259908,"Sewer repair",$395.00,10-28-2026,Yes
+"735 S Stardust Ln","735 S Stardust Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1259908,"Markup: Sewer repair",$79.00,10-28-2026,Yes
 "537 W Kingman Dr","537 W Kingman Dr","Apartment Resurfacing","54000: General Construction Expense",1259909,"Bill for Tub Resurfashing",$575.30,10-28-2026,Yes
 "537 W Kingman Dr","537 W Kingman Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1259909,"Markup: Bill for Tub Resurfashing",$115.06,10-28-2026,Yes
 "T25-087 - 2443 N Ironwood Ridge","T25-087 - 2443 N Ironwood Ridge","Cool Command","58015: Replaced Water Heater",1259999,"Bill for Electric Water Heater Replacement","$1,200.00",10-29-2026,Yes
@@ -4230,15 +4230,15 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "1324 N Farrell Court",,Kenia,"51500: Cleaning Expense",1260001,"Bill for Office Cleaning",$175.00,10-29-2026,Yes
 "410 E 9th Ave","410 E 9th Ave Apt 14","MCW Advanced Solutions LLC","54000: General Construction Expense",1260002,"Foam Repair",$450.00,10-29-2026,Yes
 "410 E 9th Ave","410 E 9th Ave Apt 14","Rosenbaum Realty Group","6600: Vendor Markup Expense",1260002,"Markup: Foam Repair",$90.00,10-29-2026,Yes
-"1702 W Shangri La Rd","1702 W Shangri La Rd Unit 2","Repair Masters","58000: Plumbing Expense",1256131,"Parts and Materials, Leak under kitchen sink - The tailpiece for the drain was cut a little short and the pipe system sagged over time and disconnected itself. Installed a slightly longer tailpiece and new gasket checjed for leaks",$105.77,10-27-2026,Yes
+"1702 W Shangri La Rd","1702 W Shangri La Rd Unit 2","Repair Masters","58000: Plumbing Expense",1256131,"Kitchen sink repair",$105.77,10-27-2026,Yes
 "733 Morris Cir",2,"Repair Masters","50750: Appliance Expense",1260003,"Bill for The Fridge Is Not Cooling",$820.81,10-29-2026,Yes
 "544 W 9th st","544 W 9th St Apt 3","Tropical Air","50252: AC General Repairs Exp",1260004,"AC repair","$1,323.00",10-29-2026,Yes
 "544 W 9th st","544 W 9th St Apt 3","Rosenbaum Realty Group","6600: Vendor Markup Expense",1260004,"Markup: AC repair",$132.30,10-29-2026,Yes
 "836 E Junction",,"R&S Quality Glass","59750: Window Expense",1260006,"Bill for Kitchen Window",$353.73,10-29-2026,Yes
 "836 E Junction",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1260006,"Markup: Bill for Kitchen Window",$35.37,10-29-2026,Yes
-"T26-004  - 2215 W Silverbell Oasis Way","T26-004  - 2215 W Silverbell Oasis Way","Desert Ground Solutions","55000: Landscaping Expense",1260009,"Bill for Tree In Front Yard Is Slightly Uprooted Slightly Leaning On Roof Over Garage From Wind Storm",$300.00,10-29-2026,Yes
-"T26-004  - 2215 W Silverbell Oasis Way","T26-004  - 2215 W Silverbell Oasis Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1260009,"Markup: Bill for Tree In Front Yard Is Slightly Uprooted Slightly Leaning On Roof Over Garage From Wind Storm",$60.00,10-29-2026,Yes
-"1000 N Pueblo",,"Tropical Air","50252: AC General Repairs Exp",1260012,"Bill for A Leak In The Hallway On The Ceiling (clone)",$227.00,10-29-2026,Yes
+"T26-004  - 2215 W Silverbell Oasis Way","T26-004  - 2215 W Silverbell Oasis Way","Desert Ground Solutions","55000: Landscaping Expense",1260009,"Tree in Front Yard",$300.00,10-29-2026,Yes
+"T26-004  - 2215 W Silverbell Oasis Way","T26-004  - 2215 W Silverbell Oasis Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1260009,"Markup: Tree in Front Yard",$60.00,10-29-2026,Yes
+"1000 N Pueblo",,"Tropical Air","50252: AC General Repairs Exp",1260012,"Repair leak in ceiling",$227.00,10-29-2026,Yes
 "1000 N Pueblo",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1260012,"Markup: Bill for A Leak In The Hallway On The Ceiling (clone)",$45.40,10-29-2026,Yes
 "410 E 9th Ave","410 E 9th Ave Apt 19","Repair Masters","59750: Window Expense",1260013,"Bill for window for the smaller room is broken",$389.10,10-29-2026,Yes
 "Delano St","T25-033 2 - 354 W Delano St #2","Desert Ground Solutions","51503: Trash out Exp",1260016,"Bill for Trash Out - Interior and Exterior",$165.00,10-29-2026,Yes
@@ -4251,10 +4251,7 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "508 W 18th St","508 W 18th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1256853,"Markup: Camera",$29.50,10-29-2026,Yes
 "455 West Kelso Street","T25-030 3 - 455 West Kelso Street #109","ROSANO'S SALES AND SERVICE LLC","50750: Appliance Expense",1260086,"Refrigerator - repair",$289.20,10-29-2026,Yes
 "455 West Kelso Street","T25-030 3 - 455 West Kelso Street #109","Rosenbaum Realty Group","6600: Vendor Markup Expense",1260086,"Markup: Refrigerator - repair",$57.84,10-29-2026,Yes
-,,"SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910004655773 04/26","910004655773 4/26",$53.21,10-01-2026,No
 "302 W Flores St, Tucson, AZ 85705",,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense","1241441874 4/26","1241441874 4/26",$153.55,10-01-2026,No
-,,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense",2837304122,"2837304122 8/26",$58.32,10-01-2026,No
-,,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense",2837304122,"2837304122  9/26",$27.74,10-01-2026,No
 "1718 E 6th Ave","1722 E 6th Ave","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,10-28-2026,Yes
 "45047 W Bahia Dr","45047 W Bahia Dr","Global Water","59506: Water Utility Expense",0001064381-000021931,0001064381-000021931,$165.00,10-01-2026,Yes
 "3333 W 8th","3333 W 8th St - G3","Repair Masters","50750: Appliance Expense",1260667,"Parts and Materials","$1,449.00",10-29-2026,Yes
@@ -4270,21 +4267,21 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","53014: Re-Lease A
 "3333 W 8th",,"Graham County Electric Cooperative","59501: Electric Utility Expense",2822037,"2822037 10/26",$35.35,10-07-2026,Yes
 "3333 W 8th",,Nationwide,"56021: Insurance - Liab/Umb",,,"$2,002.41",10-01-2026,Yes
 "3333 W 8th",,Chase,"53002: Bank Fees Exp",,,$25.00,10-01-2026,Yes
-"770 N Dodge",,"Repair Masters","58000: Plumbing Expense",1259924,"Pool leak - Notice a leak coming from the pool pump and boilers room, inspected it and the backwash valve water was going thru, I shut the pump off and removed the valve, both O rings were broken, I went to home Depot but didn't have them, I had a set of O rings and installed similar ones and it worked perfectly fine, it stopped leaking pictures submitted completed,",$133.90,10-29-2026,Yes
-"2858 E Shannon St","2858 E Shannon St","Repair Masters","58000: Plumbing Expense",1259925,"Leak - The RO system drain was pretty dirty from use. removed the drain sleeve and cleaned it up a bit and swapped the existing o-ring with a new one I had on the truck. After that, I trimmed the drain tube a little to allow for better grip on the tube as the portion previously inserted into the sleeve was chewed up and possibly contributed to the leak. I then put the system back into service and tested the drain by filling the sink basin half full and then draining a couple gallons of water all at once. This seemed to do the trick as I did not see any additional leaks at this point",$221.90,10-29-2026,Yes
+"770 N Dodge",,"Repair Masters","58000: Plumbing Expense",1259924,"Pool leak",$133.90,10-29-2026,Yes
+"2858 E Shannon St","2858 E Shannon St","Repair Masters","58000: Plumbing Expense",1259925,"RO leak service call",$221.90,10-29-2026,Yes
 "1718 E 6th Ave","1718 E 6th Ave","Repair Masters","52000: Doors Expense",1259928,"Door leak - Replace the door sweep at the base of the 96.90 door frame. and added a door sweep to the bottom of the door., Parts",$252.97,10-29-2026,Yes
 "733 Morris Cir","733 S Morris Cir Apt 3","Repair Masters","50252: AC General Repairs Exp",1259922,"Parts and Materials, Reattach drain line from AC unit - Glued new fittings and reattached drain line on roof",$128.39,10-29-2026,Yes
 "3058 East Michelle Way","3058 East Michelle Way","Repair Masters","54000: General Construction Expense",1259906,"Pick up belogings - Pick up",$96.90,10-29-2026,Yes
-"770 N Dodge",,"Repair Masters","51500: Cleaning Expense",1259927,"Laundry cleaning - Clean laundry, throw thrash out and put a new bag in , clean washers and dryers, filters, clean and use tylex to desinfect and sanitize washers and dryers, door knob, sweep the floor pictures submitted completed.",$110.00,10-29-2026,Yes
-"455 West Kelso Street","T25-030 8 - 455 West Kelso Street #118","Repair Masters","52500: Electrical Expense",1259921,"Electrical outlet, patio ceiling hole - Arrive unit and inspected the issue with the outlet, removed outlet and turn breaker on it had no power coming in, troubleshoot the power and installed new outlet, wire it back on and worked perfectly fine tested with voltmeter all good , patio water leak ceiling, cut out affected area measured and cut out new drywall to install, mesh and taped it , compound mix apply, texture it and painted, clean up, tenant was present and satisfied pictures submitted.",$267.80,10-29-2026,Yes
-"2625 N Alvernon Way",,"Repair Masters","51500: Cleaning Expense",1259926,"Laundry cleaning - Clean laundry washer and dryers, sweep floors and mopped, clean up the filters, wiped out the washers and counter top , throw thrash and put new bag completed pictures submitted.",$110.00,10-29-2026,Yes
+"770 N Dodge",,"Repair Masters","51500: Cleaning Expense",1259927,"Laundry cleaning",$110.00,10-29-2026,Yes
+"455 West Kelso Street","T25-030 8 - 455 West Kelso Street #118","Repair Masters","52500: Electrical Expense",1259921,"Electrical Repairs",$267.80,10-29-2026,Yes
+"2625 N Alvernon Way",,"Repair Masters","51500: Cleaning Expense",1259926,"Laundry room",$110.00,10-29-2026,Yes
 "410 E 9th Ave","Unit 5","Repair Masters","59750: Window Expense",1258101,"Parts and Materials, Windows - Boarded",$170.45,10-29-2026,Yes
 "704 W 11Th St",,"Repair Masters","58000: Plumbing Expense",1256144,"Parts and Materials, Fill valve - Swapped out new fill valve.",$113.92,10-29-2026,Yes
-"T25-008 - 1713 N Village Dr","T25-008 - 1713 N Village Dr","Repair Masters","58015: Replaced Water Heater",1259920,"No hot water - Arrive unit and inspected the water heater, troubleshoot check gas line and valve , all good . Opened the knob to pilot to start when on , I put it on hot on thermostat, it stayed on , check water in the kitchen was coming out warm, will get hot after minutes of being turn back on , completed pictures submitted.",$94.25,10-29-2026,Yes
+"T25-008 - 1713 N Village Dr","T25-008 - 1713 N Village Dr","Repair Masters","58000: Plumbing Expense",1259920,"Water Heater service call",$94.25,10-29-2026,Yes
 "2030 W Carson Rd","2030 W Carson Rd","Repair Masters","54011: Pool Maintenance/Repair",1261048,"Replace Automatic Filler",$107.64,10-29-2026,No
 "3333 W 8th",,"First Fidelity Bank","55750: Mortgage Expense",,"Thatcher Complex Mortgage","$14,820.19",10-02-2026,Yes
 "3333 W 8th",,"First Fidelity Bank","55752: Mortgage Interest Exp",,"Thatcher Complex Mortgage","$8,978.08",10-02-2026,Yes
-"2030 W Carson Rd","2030 W Carson Rd","Aqua Pool","54011: Pool Maintenance/Repair",1261055,"Bill for Pool Vacuum replacement",$576.80,10-29-2026,No
+"2030 W Carson Rd","2030 W Carson Rd","Agua Pools LLC","54011: Pool Maintenance/Repair",1261055,"Bill for Pool Vacuum replacement",$576.80,10-29-2026,No
 "2030 W Carson Rd","2030 W Carson Rd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1261055,"Markup: Bill for Pool Vacuum replacement",$57.68,10-29-2026,No
 "1000 N Pueblo",,"Western Alliance Bank","55752: Mortgage Interest Exp","Farrell Court Constr","Farrell Court Constr",$249.93,10-20-2026,Yes
 "1000 N Pueblo",,"Western Alliance Bank","55750: Mortgage Expense","Farrell Court Constr","Farrell Court Constr",$207.48,10-20-2026,Yes
@@ -4401,13 +4398,13 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 10/26","702
 "T25-037 2 - 4650 East 17th Street",,"City of Tucson","59506: Water Utility Expense","1393947-333212 10/26","1393947-333212 10/26",$32.64,10-20-2026,Yes
 "T25-037 2 - 4650 East 17th Street",,"City of Tucson","59503: Sewer Utility Expense","1393947-333212 10/26","1393947-333212 10/26",$39.30,10-20-2026,Yes
 "T25-037 2 - 4650 East 17th Street",,"City of Tucson","59504: Trash Utility Expense","1393947-333212 10/26","1393947-333212 10/26",$32.09,10-20-2026,Yes
-"25873 W. Miami Street","25873 W. Miami Street","Desert City Pools LLC","54011: Pool Maintenance/Repair",1264190,"Service call, 2 Inch High Temp Union, Misc PVC, 2"" x 10' SCH 40 198 PVC Pipe",$220.79,10-16-2026,Yes
-"25873 W. Miami Street","25873 W. Miami Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1264190,"Markup: Service call, 2 Inch High Temp Union, Misc PVC, 2"" x 10' SCH 40 198 PVC Pipe",$44.16,10-16-2026,Yes
+"25873 W. Miami Street","25873 W. Miami Street","Desert City Pools LLC","54011: Pool Maintenance/Repair",1264190,"Pool Repair",$220.79,10-16-2026,Yes
+"25873 W. Miami Street","25873 W. Miami Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1264190,"Markup: Pool Repair",$44.16,10-16-2026,Yes
 "Delano St","T25-033 2 - 354 W Delano St #2","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","0412270535 10/26","0412270535 10/26",$103.83,10-23-2026,Yes
-"770 N Dodge",,"Cool Command","54000: General Construction Expense",1264233,"Bill for Exterior Paint and Stucco Repairs- this meld is for the initial deposit","$6,555.00",10-30-2026,Yes
-"770 N Dodge",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1264233,"Markup: Bill for Exterior Paint and Stucco Repairs- this meld is for the initial deposit",$655.50,10-30-2026,Yes
-"12412 W MONTEBELLO AVE","12412 W MONTEBELLO AVE","Affordable Appliance Repair","50759: Appliance service call",1261680,"Refrigerator Ice Maker CONCERN: Customer Reports Samsung Ice Maker Is Not Working And Is Frozen Over. DIAGNOSTIC AND CAUSE: Found Ice Maker Frozen Over Underneath And In Back Of Ice Maker Mold. Ice Maker Is Splashing During Fill Cycle Causing Icing And Frost. CORRECTION: Sealed Ice Housing With Samsung Approved RTV Sealer, Replaced Ice Maker Auger Heater, Ice Maker, Y Clips To Evaporator Coil To Ice Maker, Relocate Ice Maker Fill Tube To Relocation Area. Need To Replace Ice Maker And Light Bulb In Freezer Estimated Cost $225 Labor Parts $317.13 Total $542.13 - Declined",$89.00,10-28-2026,Yes
-"12412 W MONTEBELLO AVE","12412 W MONTEBELLO AVE","Rosenbaum Realty Group","6600: Vendor Markup Expense",1261680,"Markup: Refrigerator Ice Maker CONCERN: Customer Reports Samsung Ice Maker Is Not Working And Is Frozen Over. DIAGNOSTIC AND CAUSE: Found Ice Maker Frozen Over Underneath And In Back Of Ice Maker Mold. Ice Maker Is Splashing During Fill Cycle Causing Icing And Frost. CORRECTION: Sealed Ice Housing With Samsung Approved RTV Sealer, Replaced Ice Maker Auger Heater, Ice Maker, Y Clips To Evaporator Coil To Ice Maker, Relocate Ice Maker Fill Tube To Relocation Area. Need To Replace Ice Maker And Light Bulb In Freezer Estimated Cost $225 Labor Parts $317.13 Total $542.13 - Declined",$17.80,10-28-2026,Yes
+"770 N Dodge",,"Cool Command","54000: General Construction Expense",1264233,"Initial deposit for Exterior Paint and Stucco Repairs","$6,555.00",10-30-2026,Yes
+"770 N Dodge",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1264233,"Initial deposit for Exterior Paint and Stucco Repairs",$655.50,10-30-2026,Yes
+"12412 W MONTEBELLO AVE","12412 W MONTEBELLO AVE","Affordable Appliance Repair","50759: Appliance service call",1261680,"Refrigerator Ice Maker service call",$89.00,10-28-2026,Yes
+"12412 W MONTEBELLO AVE","12412 W MONTEBELLO AVE","Rosenbaum Realty Group","6600: Vendor Markup Expense",1261680,"Markup: Refrigerator Ice Maker service call",$17.80,10-28-2026,Yes
 "2030 W Carson Rd","2030 W Carson Rd","Agua Pools LLC","54010: Pool Cleaning",1264355,"Weekly Pool Service (October 1st - November 1st), Convenience Fee (Card) - 3%",$149.35,10-30-2026,No
 "2030 W Carson Rd","2030 W Carson Rd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1264355,"Markup: Weekly Pool Service (October 1st - November 1st), Convenience Fee (Card) - 3%",$29.87,10-30-2026,No
 "3333 W 8th St Bld D","3333 W 8th St Bld D - D10","JSS Remodeling LLC","54000: General Construction Expense",1262010,"Drywall repair, Roof repairs above D10 and men's locker room","$1,000.00",10-20-2026,Yes
@@ -4438,7 +4435,7 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 10/26","702
 "860 E Brown Rd Units 21 - 24","860 E Brown Rd Unit 22","City of Mesa","59502: Gas Utility Expense","991150-131269 10/26","991150-131269 10/26",$76.89,10-19-2026,Yes
 "1324 N Farrell Court",,"Cox Communications","59508: Internet Exp","0018501201234001 10/26","0018501201234001 10/26",$258.34,10-17-2026,No
 "1324 N Farrell Court","1324 N Farrell Ct Suites 2","Repair Masters","51500: Cleaning Expense","110 #TNK8PHU","V's House Cleaning",$350.00,10-18-2026,Yes
-"T25-061 - 2730 N East Gate Dr #1","T25-061 - 2730 N East Gate Dr #1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","7970290742 10/26","7970290742 10/26",$74.61,10-19-2026,Yes
+"T25-061 - 2730 N Eastgate Dr #1","T25-061 - 2730 N Eastgate Dr #1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","7970290742 10/26","7970290742 10/26",$74.61,10-19-2026,Yes
 "1050 W University Dr","1050 W University Dr Apt 202",SRP,"59501: Electric Utility Expense","031-339-000 Final","031-339-000 Final",$28.48,10-28-2026,Yes
 "1746 E Desert Moon Trl","1746 E Desert Moon Trl",SRP,"59501: Electric Utility Expense","911-270-104 9/26 & 10/26","911-270-104 9/26",$51.32,10-27-2026,Yes
 "1746 E Desert Moon Trl","1746 E Desert Moon Trl",SRP,"59501: Electric Utility Expense","911-270-104 9/26 & 10/26","911-270-104  10/26",$57.05,10-27-2026,Yes
@@ -4508,7 +4505,7 @@ Weber,"1001 E Weber Dr","City of Tempe","59506: Water Utility Expense","68995361
 "3360 W Madera Dr","3360 W Madera Dr",APS,"59501: Electric Utility Expense","2438255292 10/26","2438255292 10/26",$97.04,10-19-2026,Yes
 "826 E 4th Place","826 E 4th Pl Apt B","City of Mesa","59502: Gas Utility Expense","991150-129794 10/26","991150-129794 10/26",$28.01,10-14-2026,Yes
 "826 E 4th Place","826 E 4th Pl Apt B","City of Mesa","59504: Trash Utility Expense","991150-129794 10/26","991150-129794 10/26",$43.31,10-14-2026,Yes
-"931 W Martin Rd","931 W Martin Rd","Arizona Water Company","59506: Water Utility Expense","100128853 10/26","100128853 10/26",$168.38,10-15-2026,No
+"931 W Martin Rd","931 W Martin Rd","Arizona Water Company","59506: Water Utility Expense","100128853 10/26","100128853 10/26",$168.38,10-15-2026,Yes
 "38542 North Jessica Lane","38542 North Jessica Lane","San Tan Pool Services","51507: Pool Cleaning Expense",1272421,"SHOCK TRI CHLOR PER LB",$40.00,10-01-2026,Yes
 "38542 North Jessica Lane","38542 North Jessica Lane","Rosenbaum Realty Group","6600: Vendor Markup Expense",1272421,"Markup: SHOCK TRI CHLOR PER LB",$4.00,10-01-2026,Yes
 "3333 W 8th St Bld E","3333 W 8th St Bld E - E01","Advanced Air Systems","54000: General Construction Expense",143418096,"water heater service call",$80.00,10-21-2026,Yes
@@ -4576,7 +4573,7 @@ Allen,"320 S Allen","City of Mesa","59504: Trash Utility Expense","837204-110551
 "15547 S Moon Valley Rd","Unit 3",APS,"59501: Electric Utility Expense","2715255802 11/26","2715255802 11/26",$41.96,10-27-2026,Yes
 "T25-087 - 2443 N Ironwood Ridge","T25-087 - 2443 N Ironwood Ridge","Cool Command","54000: General Construction Expense",1277597,"Bill for mold in hallway closet",$495.00,10-26-2026,Yes
 "T25-087 - 2443 N Ironwood Ridge","T25-087 - 2443 N Ironwood Ridge","Rosenbaum Realty Group","6600: Vendor Markup Expense",1277597,"Markup: Bill for mold in hallway closet",$49.50,10-26-2026,Yes
-"6320 N 16th St",,"City Wide Pest Control Inc.","57504: Pest Control Monthly Services","INVOICE-108009 - 10/26","Contract Pest Control 10/26",$39.00,10-29-2026,Yes
+"6320 N 16th St",,"City Wide Pest Control Inc.","57504: Pest Control Monthly Services","INVOICE-108009 - 10/26","Contract Pest Control 10/26",$39.00,10-29-2026,No
 "4603 East Jones Avenue","4603 East Jones Avenue","City of Phoenix","59506: Water Utility Expense","7802824728 10/26","7802824728 10/26",$53.30,10-20-2026,Yes
 "4603 East Jones Avenue","4603 East Jones Avenue","City of Phoenix","59503: Sewer Utility Expense","7802824728 10/26","7802824728 10/26",$23.43,10-20-2026,Yes
 "4603 East Jones Avenue","4603 East Jones Avenue","City of Phoenix","59501: Electric Utility Expense","7802824728 10/26","7802824728 10/26",$42.37,10-20-2026,Yes
@@ -4605,7 +4602,7 @@ Allen,"320 S Allen","City of Mesa","59504: Trash Utility Expense","837204-110551
 "1750 E 6th Ave",1750,"City of Mesa","59506: Water Utility Expense","991150-153542 10/26","991150-153542 10/26",$45.81,10-16-2026,Yes
 "1750 E 6th Ave",1750,"City of Mesa","59503: Sewer Utility Expense","991150-153542 10/26","991150-153542 10/26",$33.71,10-16-2026,Yes
 "1750 E 6th Ave",1750,"City of Mesa","59504: Trash Utility Expense","991150-153542 10/26","991150-153542 10/26",$151.28,10-16-2026,Yes
-"4830 N 73Rd St Unit 10","4830 N 73Rd St Unit 10","SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910004921580 10/26","910004921580 10/26",$11.89,10-15-2026,Yes
+"4830 N 73rd St Unit 10","4830 N 73rd St Unit 10","SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910004921580 10/26","910004921580 10/26",$11.89,10-15-2026,Yes
 ,,"Thatcher 8th st Fitness Club","5009: Managment Payroll Contribution",,,"$6,000.00",10-01-2026,Yes
 "3333 W 8th",,"Town of Thatcher","59503: Sewer Utility Expense","6.3000.02 10/26","6.3000.02 9/26","$1,352.00",10-01-2026,Yes
 "3333 W 8th St Thatcher Gym","3333 W 8th St Thatcher Gym","SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910003246634 10/26","910003246634 9/26",$661.57,10-31-2026,Yes
@@ -4615,4 +4612,13 @@ Allen,"320 S Allen","City of Mesa","59504: Trash Utility Expense","837204-110551
 "361 South 16th Place","361 South 16th Place",Newrez,"55750: Mortgage Expense","0214939373 10/26",,"$1,530.33",10-31-2026,Yes
 "3520 N La Paz Dr","3520 N La Paz Dr",APS,"59501: Electric Utility Expense",,"Energy Usage Cost, Taxes, Fees & Other Charges, Energy, System Benefits Charge (221.00 kWh X $0.00361/kWh), Federal Transmission And Ancillary Services (221.00 kWh x $0.01097/kWh), Energy Delivery Service Charge (221.00 kWh X $0.03469/kWh), Generation Of Electricity (221.00 kWh X $0.07998/kWh), Basic Service and Other Charges, Basic Service Charge, Environmental Benefits Surcharge, Power Supply Adjustment, Federal Transmission Cost Adjustment, LFCR Adjustor, Court Resolution Surcharge, Regulatory Assessment, Franchise Fee, State Sales Tax, County Sales Tax, City Sales Tax",$50.97,10-21-2026,Yes
 "1326 Miller",,"City of Tempe","59506: Water Utility Expense",,"Monthly Service Charge, Storm Water Environmental Charge, Consumption Charges, State Water Quality Assurance Fee, City Tax 1.8%, State Tax 6.3%, Monthly Service Charge, Wastewater Usage Amount - 70.15 @ $0.272, 96 Gal Refuse Containers 1 @ $34.51",$136.79,10-20-2026,Yes
-Totals,,,,,,"$604,524.48",,
+"15547 S Moon Valley Rd","Unit 3","Arizona Water Company","53026: Convenience Fee Exp","100128850 10/26",,$0.35,10-26-2026,Yes
+"455 West Kelso Street",,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2411269251 FInal","2411269251 FInal",$129.18,10-20-2026,Yes
+"802 W Fairlane Ct","802 W Fairlane Ct","HOA or Vision Community Management","53010: HOA Exp","Oct 26","Oct 26 Assessment",$288.37,10-20-2026,No
+"4830 N 73rd St Unit 10","4830 N 73rd St Unit 10","Sarkis Manor Association","53010: HOA Exp","Nov 26 Assessment","Nov 26 Assessment",$330.67,10-15-2026,No
+"2858 E Shannon St","2858 E Shannon St","Brown Community Management - HOA","53010: HOA Exp","Nov 26 Assessment","Nov 26 Assessment",$90.00,10-19-2026,No
+"770 N Dodge",,"SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910005065750 10/26","910005065750 10/26",$198.01,10-13-2026,Yes
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910005083534 10/26","910005083534 10/26",$35.91,10-12-2026,Yes
+"733 Morris Cir",1,"City of Mesa","59501: Electric Utility Expense","991150-127331 10/26","991150-127331 10/26",$18.98,10-01-2026,No
+"733 Morris Cir",1,"City of Mesa","59504: Trash Utility Expense","991150-127331 10/26","991150-127331 10/26",$48.00,10-01-2026,No
+Totals,,,,,,"$605,524.68",,
