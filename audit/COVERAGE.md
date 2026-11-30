@@ -17,4 +17,4 @@ All Jan-Nov cached; Oct and Nov re-pulled 2026-11-30.
 - [x] Every OPEN_ITEMS row re-checked
 - [x] Report .md, .xlsx, dashboard .html, baseline .json saved; committed and pushed
 - [~] Drive: 11 monthly ledger sheets "Bills YTD 2026-MM" + audit xlsx uploaded (split approved; no single combined master sheet). 2026-11-30: Oct and Nov sheets re-uploaded, 11-23 versions renamed '(superseded 2026-11-23 pull)', 'Owner Statement Audit 2026-11-30' xlsx added
-- [x] Dashboard Artifact published (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA, v3 = 2026-11-30)  - [ ] Email sent  - [ ] Push notification sent (tick when done 2026-11-30)
+- [x] Dashboard Artifact published (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA, v3 = 2026-11-30)  - [x] Email sent 2026-11-30  - [x] Push notification sent 2026-11-30
