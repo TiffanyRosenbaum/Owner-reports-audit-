@@ -4,6 +4,7 @@
 - [x] 2026-01  [x] 2026-02  [x] 2026-03  [x] 2026-04  [x] 2026-05  [x] 2026-06  [x] 2026-07  [x] 2026-08 (all tied 2026-11-23)
 - [x] 2026-09 (tied 4,054 rows)  [x] 2026-10 (re-pulled 2026-11-30, tied 4,619 rows)  [x] 2026-11 (re-pulled 2026-11-30, tied 3,759 rows; re-pull again next run)
 All Jan-Nov cached; Oct and Nov re-pulled 2026-11-30.
+- [x] 2026-11 re-pulled 2026-12-14 (3,970 rows, tied; grew from 3,759)  [x] 2026-12 (1-14, 3,108 rows, tied; re-pull again next run). Property (576) and lease (1,665) CSVs saved in data/rentvine/ (2026-12-14).
 
 ## Every full audit
 - [x] Row counts and totals tie to report header for every month
@@ -13,8 +14,9 @@ All Jan-Nov cached; Oct and Nov re-pulled 2026-11-30.
 - [x] Check 3 account map (first-time vendor >$500 NOT run) across all months
 - [x] Check 4 duplicates (Rentvine) across all months (reference, account+service month, vendor/property/amount)
 - [~] Check 5 utilities: occupancy for ALL bills done; spikes vs trailing 3 months only (last-year baseline NOT pulled)
-- [~] (2026-11-30: Oct 1,566 and Nov 1,375 lines re-pulled; AppFolio fee settings/renewals NOT re-pulled) AppFolio bills Jan-Nov cached in data/appfolio/bills/ (completeness UNCONFIRMED; AppFolio occupancy/electric/spike checks not run)
+- [~] (2026-12-14: AppFolio Nov re-pull returned only 194 of ~1,375 lines and a full-month Dec request timed out; Dec 1-14 pulled as two weeks inline (91 lines), reviewed by eye, NOT cached; fee settings re-pulled, 688 props/245 flagged unchanged; renewals NOT re-pulled) (2026-11-30: Oct 1,566 and Nov 1,375 lines re-pulled; AppFolio fee settings/renewals NOT re-pulled) AppFolio bills Jan-Nov cached in data/appfolio/bills/ (completeness UNCONFIRMED; AppFolio occupancy/electric/spike checks not run)
 - [x] Every OPEN_ITEMS row re-checked
 - [x] Report .md, .xlsx, dashboard .html, baseline .json saved; committed and pushed
 - [~] Drive: 11 monthly ledger sheets "Bills YTD 2026-MM" + audit xlsx uploaded (split approved; no single combined master sheet). 2026-11-30: Oct and Nov sheets re-uploaded, 11-23 versions renamed '(superseded 2026-11-23 pull)', 'Owner Statement Audit 2026-11-30' xlsx added
-- [x] Dashboard Artifact published (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA, v3 = 2026-11-30)  - [x] Email sent 2026-11-30  - [x] Push notification sent 2026-11-30
+- [ ] 2026-12-14: Drive: Bills YTD 2026-11 and 2026-12 re-uploaded (old ones renamed superseded) and 'Owner Statement Audit 2026-12-14' added; still no single master sheet
+- [ ] Dashboard Artifact (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA) / email / push: see run notes 2026-12-14
