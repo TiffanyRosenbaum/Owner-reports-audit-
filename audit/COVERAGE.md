@@ -18,5 +18,6 @@ All Jan-Nov cached; Oct and Nov re-pulled 2026-11-30.
 - [x] Every OPEN_ITEMS row re-checked
 - [x] Report .md, .xlsx, dashboard .html, baseline .json saved; committed and pushed
 - [~] Drive: 11 monthly ledger sheets "Bills YTD 2026-MM" + audit xlsx uploaded (split approved; no single combined master sheet). 2026-11-30: Oct and Nov sheets re-uploaded, 11-23 versions renamed '(superseded 2026-11-23 pull)', 'Owner Statement Audit 2026-11-30' xlsx added
-- [ ] 2026-12-14: Drive: Bills YTD 2026-11 and 2026-12 re-uploaded (old ones renamed superseded) and 'Owner Statement Audit 2026-12-14' added; still no single master sheet
-- [ ] Dashboard Artifact (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA) / email / push: see run notes 2026-12-14
+- [x] 2026-12-14: Drive: Bills YTD 2026-11 and 2026-12 re-uploaded (old ones renamed superseded) and 'Owner Statement Audit 2026-12-14' added; still no single master sheet
+- [x] Dashboard Artifact published (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA, v6 = 2026-12-14)  - [x] Email sent 2026-12-14  - [x] Push notification sent 2026-12-14
+- RUN 2026-12-14 = INCOMPLETE (AppFolio unconfirmed; no master Drive sheet; checks listed in report top)
