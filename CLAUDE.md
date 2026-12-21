@@ -3,8 +3,7 @@
 Daily owner-statement auditor. Check Rentvine and AppFolio for billing mistakes BEFORE an owner sees them. Wrong charges are the #1 reason owners leave, so be thorough, specific and skeptical.
 
 ## Settings
-- Report recipients (email every day): Tiffany@rosenbaumrealtygroup.com, fianance@rosenbaumrealtygroup.com, Connie@rosenbaumrealtygroup.com
-- NOTE: "fianance@" is spelled exactly as Tiffany typed it on 2026-12-21. Tiffany must confirm the spelling (finance@?) before the first send. Never guess an address.
+- Report recipients (email every day): Tiffany@rosenbaumrealtygroup.com, Finance@rosenbaumrealtygroup.com, Connie@rosenbaumrealtygroup.com
 - Time zone: America/Phoenix (no daylight saving)
 - "Current month" = the 1st of this month through today. "YTD" = January 1 through today.
 - Standard management fee rates: 8% and 10%.
