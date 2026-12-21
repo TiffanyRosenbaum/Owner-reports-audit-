@@ -1,6 +1,6 @@
 # Report format
 
-Save the same content as `reports/YYYY-MM-DD.md`. Also write the spreadsheet and the dashboard (see CLAUDE.md). If email is sent, use:
+Save the same content as `reports/YYYY-MM-DD.md`. Also write the spreadsheet and the dashboard (see CLAUDE.md). Email the summary every day to the recipients listed in CLAUDE.md Settings (attach the spreadsheet only if asked; keep the email short and include the dashboard link). If the data pull failed or is incomplete, still send, and say so at the very top. Use:
 
 Subject: "Owner Statement Audit — <Mon DD> — 🔴 <n> red / 🟡 <n> yellow" (or "✅ No red flags")
 
