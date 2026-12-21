@@ -20,4 +20,5 @@ All Jan-Nov cached; Oct and Nov re-pulled 2026-11-30.
 - [~] Drive: 11 monthly ledger sheets "Bills YTD 2026-MM" + audit xlsx uploaded (split approved; no single combined master sheet). 2026-11-30: Oct and Nov sheets re-uploaded, 11-23 versions renamed '(superseded 2026-11-23 pull)', 'Owner Statement Audit 2026-11-30' xlsx added
 - [x] 2026-12-14: Drive: Bills YTD 2026-11 and 2026-12 re-uploaded (old ones renamed superseded) and 'Owner Statement Audit 2026-12-14' added; still no single master sheet
 - [x] Dashboard Artifact published (https://claude.ai/artifact/SfXdUHfCdH3RbLf3uTghdA, v6 = 2026-12-14)  - [x] Email sent 2026-12-14  - [x] Push notification sent 2026-12-14
+- 2026-12-21 (Monday FULL): Nov (3,997 rows) and Dec 1-21 (3,341 rows) re-pulled and tied; property (579) and lease (1,691) CSVs saved in data/rentvine/ (2026-12-21). [~] AppFolio: Dec 1-21 returned 83 vendor-only lines inline (not cached, reviewed by eye); Oct/Nov not re-pulled; fee settings/renewals NOT re-pulled. [ ] Drive/email/Artifact/push ticks: see bottom of file.
 - RUN 2026-12-14 = INCOMPLETE (AppFolio unconfirmed; no master Drive sheet; checks listed in report top)
