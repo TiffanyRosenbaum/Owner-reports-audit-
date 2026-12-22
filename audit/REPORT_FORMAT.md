@@ -1,6 +1,12 @@
 # Report format
 
-Save the same content as `reports/YYYY-MM-DD.md`. Also write the spreadsheet and the dashboard (see CLAUDE.md). Email the full report every day, in the email body, to the recipients in CLAUDE.md Settings. Recipients do NOT have Claude accounts, so never rely on an Artifact or dashboard link. Send with Gmail send_message and an htmlBody: a SAMPLE-free email with a data-status box, four number tiles (red lines, yellow lines, red unpaid $, red paid $), then the same sections as reports/YYYY-MM-DD.md as plain HTML tables (dollars at risk, red unpaid, red already paid, red settings, yellow, resident-pays utilities top 15, open items, resolved). Use one <style> block and plain tables; keep the body under 100 KB (Gmail clips longer mail). Do not attach files (too large to send). If the data pull failed or is incomplete, still send and say so at the very top. Use:
+Save the same content as `reports/YYYY-MM-DD.md`. Also write the spreadsheet and the dashboard (see CLAUDE.md). Daily email (decided 2026-12-21 with Tiffany): a SHORT email plus a link to a Google Sheet. Recipients (see CLAUDE.md Settings) do NOT have Claude accounts, so never link to a claude.ai Artifact or dashboard. Do not attach files (too large to send) and do not paste the whole report into the body.
+1. Build a Google Sheet from `reports/YYYY-MM-DD-audit.xlsx` (all tabs) with the Google Drive and Google Sheets connectors, so the team can filter by property, vendor, GL account and paid status.
+2. Share the sheet (view access) with Finance@rosenbaumrealtygroup.com and Connie@rosenbaumrealtygroup.com. The first time, show Tiffany the file name and the two people and wait for her yes; after her yes, repeat daily without asking.
+3. Send the email with Gmail send_message and an htmlBody: a data-status box, four number tiles (red lines, yellow lines, red unpaid $, red paid $), a real clickable button to the sheet (use a table cell with a solid background color; styled spans get stripped by Gmail), the top 5-6 red unpaid items (property, issue, vendor and ref, GL account, amount, action), one line each for resident-pays utilities and open items, and a SAMPLE-free footer. Use inline styles.
+4. If Drive or Sheets is unavailable, still send the short email, say at the top that the sheet link is missing, and do not guess a link.
+5. If the data pull failed or is incomplete, still send and say so at the very top.
+Use:
 
 Subject: "Owner Statement Audit — <Mon DD> — 🔴 <n> red / 🟡 <n> yellow" (or "✅ No red flags")
 
