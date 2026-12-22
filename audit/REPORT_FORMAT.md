@@ -1,6 +1,6 @@
 # Report format
 
-Save the same content as `reports/YYYY-MM-DD.md`. Also write the spreadsheet and the dashboard (see CLAUDE.md). Email the summary every day to the recipients listed in CLAUDE.md Settings (attach the spreadsheet only if asked; keep the email short and include the dashboard link). If the data pull failed or is incomplete, still send, and say so at the very top. Use:
+Save the same content as `reports/YYYY-MM-DD.md`. Also write the spreadsheet and the dashboard (see CLAUDE.md). Email the full report every day, in the email body, to the recipients in CLAUDE.md Settings. Recipients do NOT have Claude accounts, so never rely on an Artifact or dashboard link. Send with Gmail send_message and an htmlBody: a SAMPLE-free email with a data-status box, four number tiles (red lines, yellow lines, red unpaid $, red paid $), then the same sections as reports/YYYY-MM-DD.md as plain HTML tables (dollars at risk, red unpaid, red already paid, red settings, yellow, resident-pays utilities top 15, open items, resolved). Use one <style> block and plain tables; keep the body under 100 KB (Gmail clips longer mail). Do not attach files (too large to send). If the data pull failed or is incomplete, still send and say so at the very top. Use:
 
 Subject: "Owner Statement Audit — <Mon DD> — 🔴 <n> red / 🟡 <n> yellow" (or "✅ No red flags")
 
