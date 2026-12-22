@@ -6,6 +6,7 @@ Daily owner-statement auditor. Check Rentvine and AppFolio for billing mistakes 
 - Report recipients (email every day): Tiffany@rosenbaumrealtygroup.com, Finance@rosenbaumrealtygroup.com, Connie@rosenbaumrealtygroup.com
 - Time zone: America/Phoenix (no daylight saving)
 - "Current month" = the 1st of this month through today. "YTD" = January 1 through today.
+- NEW CLOCK starting 2027-01-01 (requested by Tiffany 2026-12-22): each run audits January 1, 2027 through YESTERDAY (America/Phoenix) and the window grows by one day every run. Jan 2 audits Jan 1; Jan 3 audits Jan 1-2; and so on, so double billing across the whole year is caught and the books stay clean. Duplicate and matching-reference checks must compare every day in the window against every other day. Open items and "new today" compare against the previous run's baseline. Before 2027-01-01, keep the earlier behavior (current month and YTD 2026).
 - Standard management fee rates: 8% and 10%.
 
 ## Read first

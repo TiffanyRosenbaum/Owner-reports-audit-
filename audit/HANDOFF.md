@@ -23,3 +23,6 @@ Read this with CLAUDE.md, then every file in audit/.
 - Rentvine unit-management-fee report blocked until a fee income account is set in accounting settings (cannot be fixed by this read-only audit).
 - Latest audit is 2026-10-01; no run since.
 - The repo has about 40 other claude/* branches from other sessions or runs; not reviewed.
+
+## New clock (2026-12-22)
+From 2027-01-01 the audit window starts Jan 1 and grows one day per run (through yesterday). See CLAUDE.md Settings.
