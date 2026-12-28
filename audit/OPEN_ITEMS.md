@@ -21,4 +21,4 @@ First seen: all items below were first seen on or before 2026-10-01 (the date th
 | OI-015 | AppFolio — a blank record ($1.00 flat) and "TEST-ONLY" (1%) are active (also TEST MFR, TEST SFR, XX Corp 1%). | Open |
 | OI-016 | 8580 W Monaco Blvd (AZ City Properties) — $11 markup on rekey #63809. Confirm the 10% upcharge is allowed. | Open |
 
-Resolved: (none yet)
+Resolved: (none yet). Re-checked 2026-11-30 against the cache: OI-001 to OI-016 all still open (see reports/2026-11-30.md).
