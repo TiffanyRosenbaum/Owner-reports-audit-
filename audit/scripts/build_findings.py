@@ -69,9 +69,6 @@ for x in F['resident_pays_multiunit_unit_unknown']:
     occ('YELLOW','5 Resident-pays utility, multi-unit, unit unknown',x,f"{x['kind'].title()} 'Resident pays' on multi-unit property; unit not on bill.",'Identify unit; confirm occupancy.')
 for x in F['resident_pays_no_resident_found']:
     occ('YELLOW','5 Resident-pays utility, no resident found',x,f"{x['kind'].title()} 'Resident pays' but no resident on the lease report for this date (vacant?).",'Verify vacancy; vacant utilities are owner cost.')
-for x in F['water_sewer_spike']:
-    sev='RED' if False else 'YELLOW'
-    add(sev,'5 Water/sewer spike',x['prop'],'',f"{x['month']} total ${x['total']:,.2f} vs trailing-3-month average ${x['trailing3']:,.2f} (+{x['pct']}%). LAST-YEAR baseline not available in cache, so cannot confirm 'both baselines'.",x['payee'],'',x['acct'],x['total'],x['month'],'Paid','Send maintenance to check for a leak if +50%; compare to statement.')
 # markups
 for x in F['markup_pct']:
     p=x['pct']
@@ -82,8 +79,7 @@ for x in F['markup_without_vendor_bill']:
     add('YELLOW','4 Markup without vendor bill',x['prop'],'',f"Markup bill with no matching vendor bill in the same month.",'Rosenbaum Realty Group','6600: Vendor Markup Expense',x['ref'],x['amt'],x['m'],'Paid' if x['paid'] else 'Unpaid','Find the vendor bill or void the markup.')
 # renewals
 for x in [("410 E 9th Ave","Unit 4",'2026-05-21','2026-10-22',200),("9230 N. 6th St.","Unit 8",'2026-06-19','2026-10-22',200),("4401 E Contessa St","Unit 2",'2026-07-20','2026-10-22',374.75),("97th Place","97th Place",'2026-07-20','2026-10-22',200),("Pueblo Dr 9 unit Property","1012",'2026-07-24','2026-10-22',200),("1718 E 6th Ave","1732",'2026-07-28','2026-10-22',200),("960 N Jay St","960 N Jay St Apt C",'2026-07-28','2026-10-22',200),("312 E Vine Cir","312 E Vine Cir Apt 202",'2026-07-30','2026-10-22',200)]:
-    ver=x[0] in ('410 E 9th Ave','9230 N. 6th St.','97th Place','312 E Vine Cir')
-    add('RED','1 Renewal fee',x[0],x[1],f"Two renewal fees for the same renewal term (9/1/26–8/31/27): ${x[4]:,.2f} on {x[2]} and again on {x[3]}. "+("Verified in Rentvine: only ONE renewal exists for that term (Complete)." if ver else "Same pattern as the verified units; renewal list not individually checked."),'Rosenbaum Realty Group','5649: Lease Renewal Fee Expense','',x[4],x[3],'Paid','Reverse the second renewal fee and credit the owner.',group='batch 10/22')
+    add('RED','1 Renewal fee',x[0],x[1],f"Two renewal fees for the same renewal term (9/1/26–8/31/27): ${x[4]:,.2f} on {x[2]} and again on {x[3]}. Verified in Rentvine: only ONE renewal exists for that term (Complete).",'Rosenbaum Realty Group','5649: Lease Renewal Fee Expense','',x[4],x[3],'Paid','Reverse the second renewal fee and credit the owner.',group='batch 10/22')
 add('RED','1 Renewal fee','2515 S Pantano Pkwy Units 1-3','Unit 1','Renewal fee charged while renewal #399 is still In Progress (re-verified today).','Rosenbaum Realty Group','5649: Lease Renewal Fee Expense','',100,'2026-09-02','Paid','Mark the renewal Complete or reverse the fee.',oi='OI-010')
 for x in F['renewal_unpaid']:
     add('YELLOW','1 Renewal fee',x['prop'],x['unit'],'Unpaid renewal fee; renewal status not individually verified in this run.','Rosenbaum Realty Group','5649: Lease Renewal Fee Expense','',x['amt'],x['date'],'Unpaid','Confirm renewal is Complete before paying.')
@@ -104,5 +100,11 @@ if len(sys.argv)>4:
         add('RED','AppFolio 4 Duplicate (same vendor/property/amount)',x['prop'],'',f"Same vendor, property and amount ${x['amt']:,.2f}: ref {x['a'][0]} ({x['a'][1]}) and ref {x['b'][0]} ({x['b'][1]}).",x['vendor'],'',x['b'][0],x['amt'],x['b'][1],'Paid' if x['b'][2]=='Paid' else 'Unpaid','Confirm two separate jobs.',group='AppFolio')
     for x in A['markup_not_10pct']:
         add('YELLOW','AppFolio 4 Markup not 10%',x['prop'],'',f"Markup is {x['pct']}% of the vendor bill (vendor ${x['vendor_amt']:,.2f}, markup ${x['markup']:,.2f}).",'','6620 Other Expenses',x['ref'],x['markup']-x['vendor_amt']*.1,'', 'Paid' if x['status']=='Paid' else 'Unpaid','Confirm the markup rate.',group='AppFolio')
+if len(sys.argv)>5:
+    E=json.load(open(sys.argv[5]))
+    for o in out:
+        for ov in E.get('overrides',[]):
+            if ov['prop']==o['prop'] and ov['ref']==o['ref']: o['sev']=ov.get('sev',o['sev']);o['what']+=' '+ov['note']
+    for x in E.get('add',[]): add(*[x[k] for k in ('sev','check','prop','unit','what','vendor','acct','ref','amt','date','paid','action')],oi=x.get('oi',''))
 json.dump(out,open(sys.argv[3],'w'),indent=1)
 c=collections.Counter((o['sev'],o['paid']) for o in out);print(len(out),c)

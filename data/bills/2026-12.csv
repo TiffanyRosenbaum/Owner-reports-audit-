@@ -1,5 +1,5 @@
 "Expense Distribution"
-"Date Range:  between 12-01-2026 and 12-21-2026"
+"Date Range:  between 12-01-2026 and 12-28-2026"
 ,,,,,,,,
 "Property Code","Unit Code",Payee,Account,"Bill Reference","Charge Description",Amount,"Bill Date","Is Paid"
 "6320 N 16th St","6320 N 16th St Apt 23","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$25.00,12-01-2026,Yes
@@ -14,11 +14,12 @@
 "16215 N 16th St","16215 N 16th St","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee","$1,050.00",12-04-2026,No
 "2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$650.00,12-21-2026,No
 "1751 W Aztec Dr.","1751 W Aztec Dr.","Cross Creek Ranch Homeowners Association","53010: HOA Exp","Dec 2026",Assessment,$45.00,12-01-2026,No
+"845 N Date","845 N Date Apt 3","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$478.50,12-27-2026,No
 "455 W Kelso St","T25-030 21 - 455 W Kelso St #237","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$289.50,12-01-2026,Yes
 "2625 N Alvernon Way","T25-015 16 - 2625 N Alvernon Way D4","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-01-2026,Yes
 "455 W Kelso St","T25-030 12 - 455 W Kelso St #135","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-01-2026,Yes
 "12436 S 38th Pl","12436 S 38th Pl","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$650.00,12-10-2026,Yes
-"4704 E Caballero St","4704 E Caballero St Apt 2","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$607.50,12-09-2026,No
+"4704 E Caballero St","4704 E Caballero St Apt 2","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$607.50,12-09-2026,Yes
 Wood,Wood,"Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$587.50,12-01-2026,Yes
 "2625 N Alvernon Way","T25-015 21 - 2625 N Alvernon Way F1","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-01-2026,Yes
 "T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$450.00,12-01-2026,Yes
@@ -235,24 +236,24 @@ Shiloh,Shiloh,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/202
 "538 E Dragon Springs Dr","538 E Dragon Springs Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$152.00,12-01-2026,Yes
 "538 E Dragon Springs Dr","538 E Dragon Springs Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$38.00,12-01-2026,Yes
 "538 E Dragon Springs Dr","538 E Dragon Springs Dr","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$120.00,12-01-2026,Yes
-"538 E Dragon Springs Dr","538 E Dragon Springs Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-01-2026,No
+"538 E Dragon Springs Dr","538 E Dragon Springs Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-01-2026,Yes
 "538 E Dragon Springs Dr","538 E Dragon Springs Dr","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-01-2026,Yes
 "3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$3.94,12-01-2026,Yes
-"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,No
-"15196 S Avalon Rd","15196 S Avalon Rd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,No
-"15196 S Avalon Rd","15196 S Avalon Rd","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$209.38,12-01-2026,No
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,Yes
+"15196 S Avalon Rd","15196 S Avalon Rd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,Yes
+"15196 S Avalon Rd","15196 S Avalon Rd","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$209.38,12-01-2026,Yes
 "45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$4.53,12-01-2026,Yes
 "45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$11.33,12-01-2026,Yes
-"45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$44.74,12-01-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,No
-"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$135.60,12-01-2026,No
-"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$33.90,12-01-2026,No
-"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-01-2026,No
-"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-01-2026,No
-"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$155.60,12-01-2026,No
-"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$38.90,12-01-2026,No
-"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-01-2026,No
-"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-01-2026,No
+"45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$44.74,12-01-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,Yes
+"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$135.60,12-01-2026,Yes
+"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$33.90,12-01-2026,Yes
+"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-01-2026,Yes
+"9321 W Hillcrest Pl","9321 W Hillcrest Pl","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-01-2026,Yes
+"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$155.60,12-01-2026,Yes
+"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$38.90,12-01-2026,Yes
+"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-01-2026,Yes
+"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-01-2026,Yes
 "7321 E Coronado Rd","7321 E Coronado Rd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$99.00,12-01-2026,Yes
 "3122 E Monterosa St","3122 E Monterosa St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$99.00,12-01-2026,Yes
 "9336 S 33Rd Dr","9336 S 33Rd Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-01-2026,Yes
@@ -1643,11 +1644,6 @@ Palmer,B,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management F
 "3520 N La Paz Dr","3520 N La Paz Dr","Repair Masters","52500: Electrical Expense",1283289,"Parts and Materials, Electrical - Laundry room lost power due to wire connection connected to fan switch.",$160.74,12-01-2026,Yes
 Wood,Wood,"JSS Remodeling LLC","57006: Paint Interior Full",1286913,"Full paint","$1,524.60",12-01-2026,Yes
 Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1286913,"Markup: Full paint",$152.46,12-01-2026,Yes
-"860 E Brown Rd Units 21 - 24",,"Vision Community Management","53010: HOA Exp","Oct 26 Assessment","Oct 2026 Assessment",$525.00,12-01-2026,Yes
-"860 E Brown Rd Units 21 - 24",,"Vision Community Management","53010: HOA Exp","Nov 26 Assessment","Nov 26 Assessment",$525.00,12-01-2026,Yes
-"860 E Brown Rd Units 21 - 24",,"Vision Community Management","53010: HOA Exp","Oct 26 Water","Oct 26 Water",$221.06,12-01-2026,Yes
-"860 E Brown Rd Units 21 - 24",,"Vision Community Management","53010: HOA Exp","Dec 26 Assessment","Dec 26 Assessment",$525.00,12-01-2026,Yes
-"860 E Brown Rd Units 21 - 24",,"Vision Community Management","53010: HOA Exp","Nov 26 Water","Nov 26 Water",$218.44,12-01-2026,Yes
 "329 S 161st Lane","329 S 161st Lane","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$179.90,12-02-2026,Yes
 "329 S 161st Lane","329 S 161st Lane","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.98,12-02-2026,Yes
 "329 S 161st Lane","329 S 161st Lane","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,Yes
@@ -1706,16 +1702,16 @@ Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1286913,"Markup
 "465 W Ivyglen St Building 6","465 W Ivyglen St Apt 111","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,Yes
 "465 W Ivyglen St Building 6","465 W Ivyglen St Apt 111","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-02-2026,Yes
 "465 W Ivyglen St Building 6","465 W Ivyglen St Apt 111","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-02-2026,Yes
-"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$111.98,12-02-2026,No
-"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$28.98,12-02-2026,No
-"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,No
-"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-02-2026,No
+"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$111.98,12-02-2026,Yes
+"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$28.98,12-02-2026,Yes
+"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,Yes
+"3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-02-2026,Yes
 "3520 N La Paz Dr","3520 N La Paz Dr","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-02-2026,Yes
-"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$58.92,12-02-2026,No
-"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.98,12-02-2026,No
-"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,No
-"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-02-2026,No
-"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-02-2026,No
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$58.92,12-02-2026,Yes
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.98,12-02-2026,Yes
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,Yes
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-02-2026,Yes
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-02-2026,Yes
 "7321 E Coronado Rd","7321 E Coronado Rd","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$57.90,12-02-2026,Yes
 "7321 E Coronado Rd","7321 E Coronado Rd","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-02-2026,Yes
 "7321 E Coronado Rd","7321 E Coronado Rd","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-02-2026,Yes
@@ -2208,10 +2204,10 @@ Palmer,"1502 W Palmer Dr Unit A","Rosenbaum Realty Group","6600: Vendor Markup E
 "8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$625.00,12-10-2026,Yes
 "1718 E 6th Ave","1728 E 6th Ave","Schlink Plumbing","58000: Plumbing Expense",1288730,"bill for plumbing repair tub drain",$425.00,12-02-2026,Yes
 "1718 E 6th Ave","1728 E 6th Ave","Rosenbaum Realty Group","6600: Vendor Markup Expense",1288730,"Markup: bill for plumbing repair tub drain",$42.50,12-02-2026,Yes
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A",Junkernaut,"51503: Trash out Exp",1288745,"Service call fee for trash removal - no work performed",$75.00,12-02-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","6600: Vendor Markup Expense",1288745,"Markup: Service call fee for trash removal - no work performed",$7.50,12-02-2026,No
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A",Junkernaut,"51503: Trash out Exp",1288745,"Service call fee for trash removal - no work performed",$75.00,12-02-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","6600: Vendor Markup Expense",1288745,"Markup: Service call fee for trash removal - no work performed",$7.50,12-02-2026,Yes
 "15716 E Chapala St","15716 E Chapala St","Topline Environmental Pumping","58001: General Plumbing Exp",1288830,"bill for septic system","$1,000.00",12-02-2026,Yes
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1288830,"Markup: bill for septic system",$100.00,12-02-2026,No
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1288830,"Markup: bill for septic system",$100.00,12-02-2026,Yes
 "4650 Caballero St",,"Leo Landscaping","55000: Landscaping Expense",1288836,"bill for monthly landscaping service",$50.00,12-02-2026,Yes
 "4650 Caballero St",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1288836,"Markup: bill for monthly landscaping service",$5.00,12-02-2026,Yes
 "21274 E. Roundup Way","21274 E. Roundup Way","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$450.00,12-07-2026,Yes
@@ -2296,22 +2292,22 @@ Wood,Wood,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident B
 "1250 S Palm","1250 S Palm","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$120.00,12-04-2026,Yes
 "1250 S Palm","1250 S Palm","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-04-2026,Yes
 "1250 S Palm","1250 S Palm","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-04-2026,Yes
-"207 Date St","207 Date St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$33.00,12-04-2026,No
-"207 Date St","207 Date St","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$50.00,12-04-2026,No
+"207 Date St","207 Date St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$33.00,12-04-2026,Yes
+"207 Date St","207 Date St","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$50.00,12-04-2026,Yes
 "207 Date St","207 Date St","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$29.50,12-04-2026,Yes
-"207 Date St","207 Date St","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$45.00,12-04-2026,No
-"207 Date St","207 Date St","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-04-2026,No
-"207 Date St","207 Date St","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-04-2026,No
-"45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$18.12,12-04-2026,No
-"45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$30.26,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$37.50,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$60.00,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.00,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$65.00,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-04-2026,No
-"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-04-2026,No
+"207 Date St","207 Date St","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$45.00,12-04-2026,Yes
+"207 Date St","207 Date St","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-04-2026,Yes
+"207 Date St","207 Date St","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-04-2026,Yes
+"45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$18.12,12-04-2026,Yes
+"45047 W Bahia Dr","45047 W Bahia Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$30.26,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$37.50,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$60.00,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.00,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$65.00,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-04-2026,Yes
+"10261 W Concordia Dr","10261 W Concordia Dr","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-04-2026,Yes
 "3122 E Monterosa St","3122 E Monterosa St","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$50.00,12-04-2026,Yes
 "3122 E Monterosa St","3122 E Monterosa St","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$63.90,12-04-2026,Yes
 "3122 E Monterosa St","3122 E Monterosa St","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$75.00,12-04-2026,Yes
@@ -2648,13 +2644,12 @@ Wood,Wood,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident B
 "4650 Caballero St","4650 E Caballero St Apt 1","AAA Landlord Services, Inc.","55500: Legal and Professional Expense",382-1964299,summons/complaint,$55.00,12-04-2026,Yes
 "1742 E 6th ave","1742 E 6th Ave","AAA Landlord Services, Inc.","55500: Legal and Professional Expense",382-1969253,summons/complaint,$55.00,12-01-2026,Yes
 "2625 N Alvernon Way","T25-015 8 - 2625 N Alvernon Way B4","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","9181781637 12/26","9181781637 12/26",$115.99,12-04-2026,Yes
-"737 W 1st ave Mesa","737 W 1st Ave Apt 103","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-03-2026,No
-"47662 W Mellen Ln","47662 W Mellen Ln","Heartland Coolidge Community Association","53010: HOA Exp","Nov 26 Assessment","Nov 26 Assessment",$96.00,12-04-2026,Yes
-"860 E Brown Rd Units 21 - 24",,"Vision Community Management","59506: Water Utility Expense","Sept 26 Water","Sept 26 Water",$223.26,12-04-2026,Yes
-"361 South 16th Place","361 South 16th Place","Heartland Coolidge Community Association","53010: HOA Exp","Oct 26 Assessment","Oct 26 Assessment",$165.00,12-04-2026,Yes
+"737 W 1st ave Mesa","737 W 1st Ave Apt 103","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-03-2026,Yes
+"47662 W Mellen Ln","47662 W Mellen Ln","Amarillo Creek Community Master Assoc","53010: HOA Exp","Nov 26 Assessment","Nov 26 Assessment",$96.00,12-04-2026,No
+"361 South 16th Place","361 South 16th Place","Heartland Coolidge Community Association","53010: HOA Exp","Oct 26 Assessment","Oct 26 Assessment",$165.00,12-04-2026,No
 "854 South San Marcos Drive","854 South San Marcos Drive","Superstition Commons","53010: HOA Exp","Octo 26 Assessment","Oct 26 Assessment",$141.62,12-04-2026,No
 "770 N Dodge","T25-001 14 - 770 N Dodge Ave Apt 14","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$299.50,12-04-2026,Yes
-"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Heartland Coolidge Community Association","53010: HOA Exp","Oct 26 Assessment","Oct 26 Assessment",$324.00,12-07-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Freeman Farms HOA","53010: HOA Exp","Oct 26 Assessment","Oct 26 Assessment",$324.00,12-07-2026,No
 "3333 W 8th",,"Rosenbaum Realty Group","5002: Bill Back to RRG",10555,,$72.00,12-07-2026,No
 "3058 East Michelle Way","3058 East Michelle Way","Dante Dimas","51501: Carpet Cleaning",1291269,"Carpet cleaning 3 rooms, halls and stairs",$174.24,12-05-2026,Yes
 "3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1291269,"Markup: Carpet cleaning 3 rooms, halls and stairs",$17.42,12-05-2026,Yes
@@ -2686,12 +2681,12 @@ Wood,Wood,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident B
 "2030 W Carson Rd","2030 W Carson Rd","Agua Pools LLC","54010: Pool Cleaning",1291738,"bill for monthly pool service",$149.35,12-02-2026,Yes
 "2030 W Carson Rd","2030 W Carson Rd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1291738,"Markup: bill for monthly pool service",$14.94,12-02-2026,Yes
 "1250 S Palm","1250 S Palm","Valley Pool Service","54010: Pool Cleaning",1291739,"Bill for Monthly Pool Service",$160.00,12-01-2026,Yes
-"1250 S Palm","1250 S Palm","Rosenbaum Realty Group","6600: Vendor Markup Expense",1291739,"Markup: Bill for Monthly Pool Service",$16.00,12-01-2026,No
+"1250 S Palm","1250 S Palm","Rosenbaum Realty Group","6600: Vendor Markup Expense",1291739,"Markup: Bill for Monthly Pool Service",$16.00,12-01-2026,Yes
 "38542 North Jessica Lane","38542 North Jessica Lane","Valley Pool Service","54010: Pool Cleaning",1291742,"Bill for Monthly Pool Service",$145.00,12-01-2026,Yes
-"38542 North Jessica Lane","38542 North Jessica Lane","Rosenbaum Realty Group","6600: Vendor Markup Expense",1291742,"Markup: Bill for Monthly Pool Service",$14.50,12-01-2026,No
+"38542 North Jessica Lane","38542 North Jessica Lane","Rosenbaum Realty Group","6600: Vendor Markup Expense",1291742,"Markup: Bill for Monthly Pool Service",$14.50,12-01-2026,Yes
 "34W 7th St",,"Leo Landscaping","55004: Landscaping One Time",1291746,"Tree In Courtyard About To Break",$200.00,12-05-2026,Yes
 "34W 7th St",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1291746,"Markup: Tree In Courtyard About To Break",$20.00,12-05-2026,Yes
-"1000 N Pueblo","1004 N Pueblo Dr","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-07-2026,No
+"1000 N Pueblo","1004 N Pueblo Dr","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-07-2026,Yes
 "1718 E 6th Ave","1728 E 6th Ave","Phoenix EZ-Keys","52003: Keys/locks/alarm Exp",1288859,"bill for rekey locks",$139.98,12-02-2026,No
 "1718 E 6th Ave","1728 E 6th Ave","Rosenbaum Realty Group","6600: Vendor Markup Expense",1288859,"Markup: bill for rekey locks",$14.00,12-02-2026,No
 Palmer,B,"Phoenix EZ-Keys","52003: Keys/locks/alarm Exp",1291748,"bill for rekey locks",$139.65,12-04-2026,No
@@ -2717,10 +2712,10 @@ Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1291773,"Markup
 "4704 E Caballero St","4704 E Caballero St Apt 2",SRP,"59501: Electric Utility Expense","657-610-109 12/26","657-610-109 12/26",$39.74,12-07-2026,Yes
 "1324 N Farrell Court","1324 N Farrell Ct Suites 2",SRP,"59501: Electric Utility Expense","317-057-004 12/26","317-057-004 12/26",$126.19,12-07-2026,Yes
 "1324 N Farrell Court","Unit 1",SRP,"59501: Electric Utility Expense","490-607-008 12/26","490-607-008 12/26",$181.94,12-07-2026,Yes
-"8281 W Sandy Ln","Unit 4","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-07-2026,No
+"8281 W Sandy Ln","Unit 4","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-07-2026,Yes
 "820 E Junction","820 E Junction St",SRP,"59501: Electric Utility Expense","190-920-107 11/26","190-920-107 11/26",$82.11,12-07-2026,Yes
 "1440 N Idaho Rd Unit 1025","1440 N Idaho Rd Unit 1025",SRP,"59501: Electric Utility Expense","624-960-104 12/26","624-960-104 12/26",$25.89,12-07-2026,No
-"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$575.00,12-09-2026,No
+"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$575.00,12-09-2026,Yes
 Wood,Wood,"R&S Quality Glass","59750: Window Expense",1292156,"Bill for Estimate to replace window pane (glass only)",$372.17,12-03-2026,Yes
 Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1292156,"Markup: Bill for Estimate to replace window pane (glass only)",$37.22,12-03-2026,Yes
 "8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A",Kenia,"51504: Deep Cleaning Exp",1292161,"Bill for DEEP CLEANING 2 BEDS",$300.00,12-07-2026,Yes
@@ -2747,7 +2742,7 @@ Wood,Wood,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management 
 "960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$58.24,12-08-2026,Yes
 "960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
 "960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$27.00,12-08-2026,Yes
-"960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,No
+"960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,Yes
 "2625 N Alvernon Way","T25-015 6 - 2625 North Alvernon Way B2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$50.32,12-08-2026,Yes
 "2625 N Alvernon Way","T25-015 6 - 2625 North Alvernon Way B2","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$311.58,12-08-2026,Yes
 "2625 N Alvernon Way","T25-015 6 - 2625 North Alvernon Way B2","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$55.00,12-08-2026,Yes
@@ -2769,13 +2764,13 @@ Wood,Wood,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management 
 "4212 N 19th St","4212 N 19th St Unit C","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,Yes
 "465 W Ivyglen St Building 6","465 W Ivyglen St Apt 111","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$100.00,12-08-2026,Yes
 "465 W Ivyglen St Building 6","465 W Ivyglen St Apt 111","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,Yes
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$399.60,12-08-2026,No
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$69.75,12-08-2026,No
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$90.00,12-08-2026,No
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,No
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$99.90,12-08-2026,No
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,No
-"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,No
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$399.60,12-08-2026,Yes
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$69.75,12-08-2026,Yes
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$90.00,12-08-2026,Yes
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,Yes
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$99.90,12-08-2026,Yes
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,Yes
+"15716 E Chapala St","15716 E Chapala St","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,Yes
 "770 N Dodge","T25-001 14 - 770 N Dodge Ave Apt 14","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$47.92,12-08-2026,Yes
 "770 N Dodge","T25-001 14 - 770 N Dodge Ave Apt 14","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$310.98,12-08-2026,Yes
 "770 N Dodge","T25-001 14 - 770 N Dodge Ave Apt 14","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$429.00,12-08-2026,Yes
@@ -2820,28 +2815,28 @@ Wood,Wood,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management 
 "T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$332.98,12-08-2026,No
 "T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,No
 "T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$15.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$25.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,No
-"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$10.92,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$69.10,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$80.00,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$55.00,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.00,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,No
-"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,No
+"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$15.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$25.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd # 4","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$10.92,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$69.10,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$80.00,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit A","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$55.00,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.00,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,Yes
+"1751 W Aztec Dr.","1751 W Aztec Dr.","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,Yes
 "2262 E Arabian Dr","2262 E Arabian Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$184.00,12-08-2026,Yes
 "2262 E Arabian Dr","2262 E Arabian Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
 "2262 E Arabian Dr","2262 E Arabian Dr","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,Yes
@@ -2865,21 +2860,21 @@ Allen,"322 S Allen","Rosenbaum Realty Group","43009: Fee For Returned Payment In
 "T25-036 3 - 2141 N Bell Ave","T25-036 3 - 2141 N Bell Ave","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$108.00,12-08-2026,Yes
 "T25-036 3 - 2141 N Bell Ave","T25-036 3 - 2141 N Bell Ave","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,Yes
 "T25-036 4 - 2143 N Bell Ave","T25-036 4 - 2143 N Bell Ave","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,Yes
-"839 E 5th","839 E 5th St Apt B","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,No
-"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,No
-"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,No
-"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.98,12-08-2026,No
-"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,No
-"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,No
+"839 E 5th","839 E 5th St Apt B","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.98,12-08-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-08-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-08-2026,Yes
 "5901 E Fairmount St Units A-B","T26-010 1 - 5901 E Fairmount St #A","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$105.00,12-08-2026,Yes
 "5901 E Fairmount St Units A-B","T26-010 1 - 5901 E Fairmount St #A","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,Yes
 "T25-005 - 1707 N Village Dr","T25-005 - 1707 N Village Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$59.60,12-08-2026,Yes
 "T25-005 - 1707 N Village Dr","T25-005 - 1707 N Village Dr","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-08-2026,Yes
 "T25-005 - 1707 N Village Dr","T25-005 - 1707 N Village Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-08-2026,Yes
-"3333 W 8th St Bld D","3333 W 8th St Bld D - D21","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$90.00,12-08-2026,No
-"3333 W 8th St Bld D","3333 W 8th St Bld D - D21","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,No
-"3333 W 8th St Bld D","3333 W 8th St Bld D - D21","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$4.55,12-08-2026,No
-"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,No
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D21","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$90.00,12-08-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D21","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-08-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D21","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$4.55,12-08-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-08-2026,Yes
 "T25-035 2 - 3435 E Pima St","T25-035 2 - 3435 E Pima St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$75.00,12-08-2026,Yes
 "T25-045 - 108 E Blacklidge Dr #1","T25-045 - 108 E Blacklidge Dr #1","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$84.00,12-08-2026,Yes
 "T25-045 - 108 E Blacklidge Dr #1","T25-045 - 108 E Blacklidge Dr #1","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$80.00,12-08-2026,Yes
@@ -2907,13 +2902,13 @@ Allen,"322 S Allen","Rosenbaum Realty Group","43009: Fee For Returned Payment In
 Palmer,,"City of Phoenix","59506: Water Utility Expense","7026104944 12/26","7026104944 12/26",$11.85,12-02-2026,Yes
 Palmer,,"City of Phoenix","59503: Sewer Utility Expense","7026104944 12/26","7026104944 12/26",$66.23,12-02-2026,Yes
 Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","7026104944 12/26",$84.74,12-02-2026,Yes
-"7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$725.00,12-11-2026,No
+"7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$725.00,12-11-2026,Yes
 "770 N Dodge",,"City of Tucson","59506: Water Utility Expense","1393947-119028 12/26","1393947-119028 12/26",$788.00,12-03-2026,Yes
 "770 N Dodge",,"City of Tucson","59503: Sewer Utility Expense","1393947-119028 12/26","1393947-119028 12/26",$416.74,12-03-2026,Yes
 "770 N Dodge",,"City of Tucson","59504: Trash Utility Expense","1393947-119028 12/26","1393947-119028 12/26",$94.60,12-03-2026,Yes
 "4717 E Camino St","4717 E Camino St Apt 2","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-08-2026,Yes
-"8610 South Avenida del Yaqui","8610 South Avenida del Yaqui","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-09-2026,No
-"15588 S Yava","15588 S Yava Rd Unit A","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-09-2026,No
+"8610 South Avenida del Yaqui","8610 South Avenida del Yaqui","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-09-2026,Yes
+"15588 S Yava","15588 S Yava Rd Unit A","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-09-2026,Yes
 "1250 S Palm","1250 S Palm","Valley Pool Service","50253: Replace Air filter Exp",1294034,"Filter Cleaning",$125.00,12-04-2026,Yes
 "1250 S Palm","1250 S Palm","Rosenbaum Realty Group","6600: Vendor Markup Expense",1294034,"Markup: Filter Cleaning",$12.50,12-04-2026,Yes
 "14951 N 145Th Ave","14951 N 145Th Ave","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-09-2026,Yes
@@ -2953,7 +2948,7 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "Delano St","T25-032 1 - 352 W Delano St #1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense",1165161726,"1165161726 10/26",$41.40,12-10-2026,Yes
 "Delano St","T25-032 1 - 352 W Delano St #1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense",1165161726,"1165161726 9/26",$48.61,12-10-2026,Yes
 "Delano St","T25-032 1 - 352 W Delano St #1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense",1165161726,"1165161726 8/26",$49.12,12-10-2026,Yes
-"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee","$1,000.00",12-11-2026,No
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee","$1,000.00",12-11-2026,Yes
 "2925 N 19th Ave # 104","2925 N 19th Ave # 104",APS,"59501: Electric Utility Expense","1256199566 12/26","1256199566 12/26",$26.07,12-02-2026,Yes
 "2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$299.50,12-11-2026,No
 "737 W 1st ave Mesa","737 W 1st Ave Apt 101","City of Mesa","59501: Electric Utility Expense","991150-127645 12/26","991150-127645 12/26",$54.29,12-04-2026,Yes
@@ -2962,17 +2957,17 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "1702 W Shangri La Rd",,"Gila Monster Roofing LLC","54005: Roof repair Exp",1295246,"Shingle roof deposit","$6,250.00",12-08-2026,Yes
 "1702 W Shangri La Rd",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1295246,"Markup: Shingle roof deposit",$625.00,12-08-2026,Yes
 "1718 E 6th Ave","1722 E 6th Ave","Tropical Air","50252: AC General Repairs Exp",1295252,"Bill for Hvac Fan No Longer Blowing, Water Leaking Down From Main Filter Duct In Hallway.","$1,795.00",12-10-2026,Yes
-"1718 E 6th Ave","1722 E 6th Ave","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295252,"Markup: Bill for Hvac Fan No Longer Blowing, Water Leaking Down From Main Filter Duct In Hallway.",$179.50,12-10-2026,No
+"1718 E 6th Ave","1722 E 6th Ave","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295252,"Markup: Bill for Hvac Fan No Longer Blowing, Water Leaking Down From Main Filter Duct In Hallway.",$179.50,12-10-2026,Yes
 "3058 East Michelle Way","3058 East Michelle Way","Five Star","53502: Carpet replacement Exp",1295255,"Replaced carpet on stairs and hallway and treated for pet odor","$1,089.30",12-01-2026,Yes
-"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295255,"Markup: Replaced carpet on stairs and hallway and treated for pet odor",$108.93,12-01-2026,No
+"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295255,"Markup: Replaced carpet on stairs and hallway and treated for pet odor",$108.93,12-01-2026,Yes
 "704 W 11Th St","704 W 11Th St Unit C","JSS Remodeling LLC","57006: Paint Interior Full",1295257,"Bill for FULL INTERIOR PAINT-1 COLOR","$1,190.70",12-09-2026,Yes
-"704 W 11Th St","704 W 11Th St Unit C","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295257,"Markup: Bill for FULL INTERIOR PAINT-1 COLOR",$119.07,12-09-2026,No
+"704 W 11Th St","704 W 11Th St Unit C","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295257,"Markup: Bill for FULL INTERIOR PAINT-1 COLOR",$119.07,12-09-2026,Yes
 "T25-064 - 3628 Jessica","T25-064 - 3628 Jessica","ROSANO'S SALES AND SERVICE LLC","50756: Stove Repair Exp",1295259,"bill for replace burner",$217.40,12-10-2026,Yes
-"T25-064 - 3628 Jessica","T25-064 - 3628 Jessica","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295259,"Markup: bill for replace burner",$21.74,12-10-2026,No
+"T25-064 - 3628 Jessica","T25-064 - 3628 Jessica","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295259,"Markup: bill for replace burner",$21.74,12-10-2026,Yes
 "19009 N 6th St","19009 N 6th St","Plumbing Vine","59249: Turn over",1295261,"Bill for TURNOVER WORK","$1,111.98",12-10-2026,No
 "19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295261,"Markup: Bill for TURNOVER WORK",$111.20,12-10-2026,No
 "9230 N. 6th St.","9230 N 6th St Apt 9","Arise Plumbing","58006: Toilet repair Exp",1295262,"bill for my toilet is not flushing",$175.00,12-10-2026,Yes
-"9230 N. 6th St.","9230 N 6th St Apt 9","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295262,"Markup: bill for my toilet is not flushing",$17.50,12-10-2026,No
+"9230 N. 6th St.","9230 N 6th St Apt 9","Rosenbaum Realty Group","6600: Vendor Markup Expense",1295262,"Markup: bill for my toilet is not flushing",$17.50,12-10-2026,Yes
 "4650 Caballero St","4650 E Caballero St Apt 1","City of Mesa","59506: Water Utility Expense","991150-178794 Deposit","991150-178794 Deposit",$210.00,12-10-2026,Yes
 "410 E 9th Ave","Unit 7","City of Mesa","59501: Electric Utility Expense","991150-112080 10/26 & 11/26","991150-112080 10/26",$70.98,12-10-2026,Yes
 "410 E 9th Ave","Unit 7","City of Mesa","59501: Electric Utility Expense","991150-112080 10/26 & 11/26","991150-112080 10/26",$56.63,12-10-2026,Yes
@@ -2998,24 +2993,24 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "T26-040 - 8839 N Willeta Dr","T26-040 - 8839 N Willeta Dr","Rosenbaum Realty Group","59512: Eviction Protection",,"11.26 EVP",$25.00,12-01-2026,Yes
 "T26-040 - 8839 N Willeta Dr","T26-040 - 8839 N Willeta Dr","Rosenbaum Realty Group","59512: Eviction Protection",,"12.26 EVP",$25.00,12-01-2026,Yes
 "960 N Jay St","960 N Jay St Apt C","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$32.72,12-10-2026,Yes
-"960 N Jay St","960 N Jay St Apt C","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-10-2026,No
-"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$92.00,12-10-2026,No
-"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$322.00,12-10-2026,No
-"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,No
-"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
+"960 N Jay St","960 N Jay St Apt C","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-10-2026,Yes
+"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$92.00,12-10-2026,Yes
+"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$322.00,12-10-2026,Yes
+"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,Yes
+"960 N Jay St","960 N Jay St Apt D","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
 "2625 N Alvernon Way","T25-015 18 - 2625 N Alvernon Way E2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$16.98,12-10-2026,Yes
 "4821 E Sheridan St Units 1-4","4821 E Sheridan St #3","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$98.92,12-10-2026,Yes
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$324.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$38.51,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$190.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$20.17,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,No
-"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,No
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$324.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt A","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$38.51,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$190.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$20.17,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,Yes
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,Yes
 "12436 S 38th Pl","12436 S 38th Pl","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$42.53,12-10-2026,Yes
 "12436 S 38th Pl","12436 S 38th Pl","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$47.67,12-10-2026,Yes
 "12436 S 38th Pl","12436 S 38th Pl","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
@@ -3035,35 +3030,35 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "5811 to 5817 E 23rd St","T26-016 - 5813 E 23rd St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$48.00,12-10-2026,Yes
 "5811 to 5817 E 23rd St","T26-016 - 5813 E 23rd St","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-10-2026,Yes
 "5811 to 5817 E 23rd St","T26-016 - 5813 E 23rd St","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-10-2026,Yes
-"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$192.00,12-10-2026,No
-"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,No
-"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$48.00,12-10-2026,No
-"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,No
+"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$192.00,12-10-2026,Yes
+"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,Yes
+"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$48.00,12-10-2026,Yes
+"1111 W University Dr #1018","1111 W University Dr #1018","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,Yes
 "350 W Delano St Units 1 and 2","T25-031 2 - 350 W Delano St #2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$20.08,12-10-2026,Yes
 "10217 N 15th Ave  Unit A  Main House","10217 N 15th Ave  Unit A  Main House","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-10-2026,No
 "10217 N 15th Ave Unit R","10217 N 15th Ave Unit R","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-10-2026,No
 "298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$176.00,12-10-2026,Yes
-"298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,No
+"298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,Yes
 "298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,Yes
 "298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$44.00,12-10-2026,Yes
-"298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
+"298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
 "298 West Dana Drive","298 West Dana Drive","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-10-2026,Yes
-"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$14.92,12-10-2026,No
-"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$32.76,12-10-2026,No
-"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$24.98,12-10-2026,No
-"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$43.26,12-10-2026,No
-"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-10-2026,No
-"1718 E 6th Ave",1724,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$32.92,12-10-2026,No
-"1718 E 6th Ave",1724,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$28.48,12-10-2026,No
-"1718 E 6th Ave",1724,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
-"1718 E 6th Ave",1724,"Rosenbaum Realty Group","4326: Month to Month Fee",,"Month to Month Fee for 12/2026",$35.00,12-10-2026,No
-"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-10-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$20.00,12-10-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
-"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-10-2026,No
+"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$14.92,12-10-2026,Yes
+"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$32.76,12-10-2026,Yes
+"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$24.98,12-10-2026,Yes
+"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$43.26,12-10-2026,Yes
+"1718 E 6th Ave","1720 E 6th Ave","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-10-2026,Yes
+"1718 E 6th Ave",1724,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$32.92,12-10-2026,Yes
+"1718 E 6th Ave",1724,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$28.48,12-10-2026,Yes
+"1718 E 6th Ave",1724,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
+"1718 E 6th Ave",1724,"Rosenbaum Realty Group","4326: Month to Month Fee",,"Month to Month Fee for 12/2026",$35.00,12-10-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-10-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$20.00,12-10-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
+"13211 S Kin Circle","13211 S Kin Cir Unit C","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-10-2026,Yes
 "112 W Inglewood","Unit 3","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$93.75,12-10-2026,Yes
 "112 W Inglewood","Unit 3","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-10-2026,Yes
 "112 W Inglewood","Unit 3","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$25.00,12-10-2026,Yes
@@ -3072,23 +3067,23 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "235 N 22nd Pl Unit 549","235 N 22nd Pl Unit 549","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$7.68,12-10-2026,Yes
 "512 E Linda Ave","512 E Linda Ave Apt 4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$5.32,12-10-2026,Yes
 "1949 West Olive Way","1949 West Olive Way","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$112.50,12-10-2026,Yes
-"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$21.00,12-10-2026,No
-"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.50,12-10-2026,No
-"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
-"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-10-2026,No
-"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,No
-"4541 E Caballero Cir",3,"Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$84.76,12-10-2026,No
-"4541 E Caballero Cir",3,"Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,No
-"4541 E Caballero Cir",3,"Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,No
-"4541 E Caballero Cir",3,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.98,12-10-2026,No
-"4541 E Caballero Cir",3,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$21.00,12-10-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.50,12-10-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-10-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 18","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,Yes
+"4541 E Caballero Cir",3,"Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$84.76,12-10-2026,Yes
+"4541 E Caballero Cir",3,"Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,Yes
+"4541 E Caballero Cir",3,"Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-10-2026,Yes
+"4541 E Caballero Cir",3,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.98,12-10-2026,Yes
+"4541 E Caballero Cir",3,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
 "940 S LaFayette Dr","940 S LaFayette Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$259.90,12-10-2026,Yes
-"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$75.00,12-10-2026,No
-"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,No
-"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$40.00,12-10-2026,No
-"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,No
-"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,No
-"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$24.00,12-10-2026,No
+"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$75.00,12-10-2026,Yes
+"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-10-2026,Yes
+"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$40.00,12-10-2026,Yes
+"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-10-2026,Yes
+"1302 South Lesueur","1302 South Lesueur","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-10-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$24.00,12-10-2026,Yes
 "900 West Broadway Avenue Lot 61","900 West Broadway Avenue Lot 61","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$151.92,12-10-2026,Yes
 "900 West Broadway Avenue Lot 61","900 West Broadway Avenue Lot 61","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-10-2026,Yes
 "900 West Broadway Avenue Lot 61","900 West Broadway Avenue Lot 61","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$37.98,12-10-2026,Yes
@@ -3103,12 +3098,12 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "3860 E. Jude Lane","3860 E. Jude Lane","Town of Gilbert","59503: Sewer Utility Expense","01017817-086839 11/26","01017817-086839 11/26",$68.80,12-01-2026,Yes
 "3860 E. Jude Lane","3860 E. Jude Lane","Town of Gilbert","59501: Electric Utility Expense","01017817-086839 11/26","01017817-086839 11/26",$48.90,12-01-2026,Yes
 "1702 W Shangri La Rd","1702 W Shangri La Rd Unit 3",APS,"59501: Electric Utility Expense","6092705436 12/26","6092705436 12/26",$18.10,12-04-2026,Yes
-"4212 N 19th St","Unit B","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$750.00,12-17-2026,No
+"4212 N 19th St","Unit B","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$750.00,12-17-2026,Yes
 "465 W Ivyglen St Building 6","Unit 112","City of Casa Grande","59501: Electric Utility Expense","964-310-109 12/26","964-310-109 12/26",$45.09,12-11-2026,No
 "465 W Ivyglen St Building 6","Unit 112",SRP,"59501: Electric Utility Expense","964-310-109 12/26","964-310-109 12/26",$45.09,12-07-2026,Yes
-"16755 West Desert Bloom Street","16755 West Desert Bloom Street","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-11-2026,No
+"16755 West Desert Bloom Street","16755 West Desert Bloom Street","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-11-2026,Yes
 "960 N Jay St","960 N Jay St Apt D",APS,"59501: Electric Utility Expense","1830681812 12/26","1830681812 12/26",$41.14,12-08-2026,Yes
-"14741 W Lucas Lane","14741 W Lucas Lane","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$498.75,12-11-2026,No
+"14741 W Lucas Lane","14741 W Lucas Lane","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$498.75,12-11-2026,Yes
 "9321 W Hillcrest Pl","9321 W Hillcrest Pl","HULL, HOLLIDAY & HOLLIDAY, PLC.","55500: Legal and Professional Expense",516943,"CIVIL BILLING - KC | TS#: 5059481 DATED: 11/30/2026 OPPOSING PARTY: ARIZONA CITY SANITARY DISTRICT OPPOSING PARTY ADDRESS: 9321 W. HILLCREST PLACE, ARIZONA CITY, AZ PURPOSE: RESPONSE TO OPPOSING COUNSEL RE: ARIZONA CITY SANITARY DISTRICT FOR DEMAND OF OVERPAYMENT CREDIT",$150.00,12-04-2026,No
 "15716 E Chapala St","15716 E Chapala St","HULL, HOLLIDAY & HOLLIDAY, PLC.","55500: Legal and Professional Expense",516948,"Court filing fee: Jasmine Black and Quamayne Black",$69.00,12-04-2026,No
 "15716 E Chapala St","15716 E Chapala St","HULL, HOLLIDAY & HOLLIDAY, PLC.","55500: Legal and Professional Expense",516948,"Attorney Fee Process eviction to judgement: Jazmine Black and Quamayne Black",$130.00,12-04-2026,No
@@ -3125,7 +3120,7 @@ Palmer,,"City of Phoenix","59504: Trash Utility Expense","7026104944 12/26","702
 "45047 W Bahia Dr","45047 W Bahia Dr","Acacia Crossings Homeowners Association","53010: HOA Exp","Nov 26-2 Assessment","Nov 26-2 Assessment",$83.82,12-14-2026,Yes
 "1491 E Dana Pl","1491 E Dana Pl","Willis Ranch Community Association","53010: HOA Exp","January 2027 Semi Annual Assessment","January 2027 Semi Annual Assessment",$460.00,12-01-2026,No
 "13211 S Kin Circle",,"Burns Pest Elimination","57500: Pest Control Expense",#2756250,"Trapping and bait stations",$65.00,12-08-2026,Yes
-"13211 S Kin Circle",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",#2756250,"Markup: Trapping and bait stations",$6.50,12-08-2026,No
+"13211 S Kin Circle",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",#2756250,"Markup: Trapping and bait stations",$6.50,12-08-2026,Yes
 "3333 W 8th","3333 W 8th St - G3","Graham County Electric Cooperative","59501: Electric Utility Expense","2822019 11/26 & 12/26","2822019 11/26",$99.59,12-14-2026,Yes
 "3333 W 8th","3333 W 8th St - G3","Graham County Electric Cooperative","59501: Electric Utility Expense","2822019 11/26 & 12/26","2822019 12/26",$43.36,12-14-2026,Yes
 "3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Graham County Electric Cooperative","59501: Electric Utility Expense","2822105 12/26","2822105 12/26",$57.23,12-07-2026,Yes
@@ -3142,86 +3137,86 @@ Allen,"320 S Allen",SRP,"59501: Electric Utility Expense","771-080-106 12/26","7
 "Boulder AJ","10552 E Boulder Dr","Arizona Water Company","53026: Convenience Fee Exp","100073575 12/26","100073575 12/26",$0.35,12-08-2026,Yes
 "1702 E 6th Ave","1714 E 6th Ave","Five Star Carpet Cleaning","53502: Carpet replacement Exp",1297719,"carpet replacement","$1,061.97",12-08-2026,No
 "1702 E 6th Ave","1714 E 6th Ave","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297719,"Markup: carpet replacement",$106.20,12-08-2026,No
-"770 N Dodge","T25-001 24 - 770 N Dodge Ave Apt 24","Cool Command","50250: Air Conditioning Expense",1297669,"Bill for Rushing Water Sound Coming From Air Conditioning.",$69.69,12-10-2026,No
-"770 N Dodge","T25-001 24 - 770 N Dodge Ave Apt 24","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297669,"Markup: Bill for Rushing Water Sound Coming From Air Conditioning.",$6.97,12-10-2026,No
+"770 N Dodge","T25-001 24 - 770 N Dodge Ave Apt 24","Cool Command","50250: Air Conditioning Expense",1297669,"Bill for Rushing Water Sound Coming From Air Conditioning.",$69.69,12-10-2026,Yes
+"770 N Dodge","T25-001 24 - 770 N Dodge Ave Apt 24","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297669,"Markup: Bill for Rushing Water Sound Coming From Air Conditioning.",$6.97,12-10-2026,Yes
 "41917 W Manderas Ln","41917 W Manderas Ln","All American Garage Door Services","53750: Garage Door",1297722,"garage door opener replacement",$586.60,12-09-2026,Yes
-"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297722,"Markup: garage door opener replacement",$58.66,12-09-2026,No
-"465 W Ivyglen St Building 6","Unit 212","Satisfied Plumbing LLC","58000: Plumbing Expense",1297679,"bill for broken or leaking pipes",$589.00,12-14-2026,No
-"465 W Ivyglen St Building 6","Unit 212","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297679,"Markup: bill for broken or leaking pipes",$58.90,12-14-2026,No
+"41917 W Manderas Ln","41917 W Manderas Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297722,"Markup: garage door opener replacement",$58.66,12-09-2026,Yes
+"465 W Ivyglen St Building 6","Unit 212","Satisfied Plumbing LLC","58000: Plumbing Expense",1297679,"bill for broken or leaking pipes",$589.00,12-14-2026,Yes
+"465 W Ivyglen St Building 6","Unit 212","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297679,"Markup: bill for broken or leaking pipes",$58.90,12-14-2026,Yes
 "704 W 11Th St","704 W 11Th St Unit C","Dante Dimas","55000: Landscaping Expense",1297683,"Landscaping front and back",$308.00,12-11-2026,Yes
-"704 W 11Th St","704 W 11Th St Unit C","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297683,"Markup: Landscaping front and back",$30.80,12-11-2026,No
+"704 W 11Th St","704 W 11Th St Unit C","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297683,"Markup: Landscaping front and back",$30.80,12-11-2026,Yes
 "26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 2","SALLY'S APPLIANCE","50761: Appliance Repair",1297692,"bill for oven is not heating at all",$296.74,12-10-2026,Yes
-"26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 2","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297692,"Markup: bill for oven is not heating at all",$29.67,12-10-2026,No
+"26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 2","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297692,"Markup: bill for oven is not heating at all",$29.67,12-10-2026,Yes
 "1000 N Pueblo",,"Dante Dimas","55000: Landscaping Expense",1297695,"bill for monthly landscaping service",$250.00,12-11-2026,Yes
-"1000 N Pueblo",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1297695,"Markup: bill for monthly landscaping service",$25.00,12-11-2026,No
+"1000 N Pueblo",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1297695,"Markup: bill for monthly landscaping service",$25.00,12-11-2026,Yes
 "6446 E Alder","6446 E Alder Ave Apt 101","Phoenix EZ-Keys","52003: Keys/locks/alarm Exp",1297700,"bill for rekey locks",$139.65,12-09-2026,No
 "6446 E Alder","6446 E Alder Ave Apt 101","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297700,"Markup: bill for rekey locks",$13.97,12-09-2026,No
 "4212 N 19th St","Unit B","Sparkly Spaces LLC","51504: Deep Cleaning Exp",1297705,"bill for deep cleaning 2b",$310.00,12-11-2026,No
 "4212 N 19th St","Unit B","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297705,"Markup: bill for deep cleaning 2b",$31.00,12-11-2026,No
 "11429 W Madero Dr","11429 W Madero Dr","David Gonzalez","55000: Landscaping Expense",1297708,"Bill for Landscaping One Time Service",$292.50,12-14-2026,Yes
-"11429 W Madero Dr","11429 W Madero Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297708,"Markup: Bill for Landscaping One Time Service",$29.25,12-14-2026,No
-"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Desert Ground Solutions","55004: Landscaping One Time",1297711,"bill for landscaping one time service",$325.00,12-15-2026,No
-"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297711,"Markup: bill for landscaping one time service",$32.50,12-15-2026,No
+"11429 W Madero Dr","11429 W Madero Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297708,"Markup: Bill for Landscaping One Time Service",$29.25,12-14-2026,Yes
+"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Desert Ground Solutions","55004: Landscaping One Time",1297711,"bill for landscaping one time service",$325.00,12-15-2026,Yes
+"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297711,"Markup: bill for landscaping one time service",$32.50,12-15-2026,Yes
 "534 South Pueblo Street","534 South Pueblo Street","Schlink Plumbing","58000: Plumbing Expense",1297712,"Bill for The Shower Drain Pipe Is Leaking Through A Crack In Our Ceiling.",$345.00,12-10-2026,Yes
-"534 South Pueblo Street","534 South Pueblo Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297712,"Markup: Bill for The Shower Drain Pipe Is Leaking Through A Crack In Our Ceiling.",$34.50,12-10-2026,No
+"534 South Pueblo Street","534 South Pueblo Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297712,"Markup: Bill for The Shower Drain Pipe Is Leaking Through A Crack In Our Ceiling.",$34.50,12-10-2026,Yes
 "11429 W Madero Dr","11429 W Madero Dr","Phoenix EZ-Keys","52003: Keys/locks/alarm Exp",1297713,"bill for rekey locks",$171.24,12-14-2026,Yes
-"11429 W Madero Dr","11429 W Madero Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297713,"Markup: bill for rekey locks",$17.12,12-14-2026,No
-"410 E 9th Ave","Unit 7","Repair Masters","51501: Carpet Cleaning",1297714,"Carpet cleaning. 2 bedroom, hall, closets and stairs.",$198.00,12-14-2026,No
-"410 E 9th Ave","Unit 7","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297714,"Markup: Carpet cleaning. 2 bedroom, hall, closets and stairs.",$19.80,12-14-2026,No
+"11429 W Madero Dr","11429 W Madero Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297713,"Markup: bill for rekey locks",$17.12,12-14-2026,Yes
+"410 E 9th Ave","Unit 7","Repair Masters","51501: Carpet Cleaning",1297714,"Carpet cleaning. 2 bedroom, hall, closets and stairs.",$198.00,12-14-2026,Yes
+"410 E 9th Ave","Unit 7","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297714,"Markup: Carpet cleaning. 2 bedroom, hall, closets and stairs.",$19.80,12-14-2026,Yes
 "186 W Brangus Way","186 W Brangus Way","Schlink Plumbing","58000: Plumbing Expense",1297716,"Bill for Water Is Leaking From The Upstairs Bathroom Through The Ceiling",$350.00,12-10-2026,Yes
-"186 W Brangus Way","186 W Brangus Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297716,"Markup: Bill for Water Is Leaking From The Upstairs Bathroom Through The Ceiling",$35.00,12-10-2026,No
+"186 W Brangus Way","186 W Brangus Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297716,"Markup: Bill for Water Is Leaking From The Upstairs Bathroom Through The Ceiling",$35.00,12-10-2026,Yes
 "Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Phoenix EZ-Keys","52003: Keys/locks/alarm Exp",1297717,"Bill for REKEY LOCKS-ESTIMATE FOR TRASH OUT",$230.81,12-14-2026,Yes
-"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297717,"Markup: Bill for REKEY LOCKS-ESTIMATE FOR TRASH OUT",$23.08,12-14-2026,No
+"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1297717,"Markup: Bill for REKEY LOCKS-ESTIMATE FOR TRASH OUT",$23.08,12-14-2026,Yes
 ,,"Rosenbaum Enterprises","3030: Owner Draw",,,"$6,150.00",12-15-2026,No
 ,,"Rosenbaum Enterprises","3030: Owner Draw",,,"$6,150.00",12-15-2026,No
 "21274 E. Roundup Way","21274 E. Roundup Way","Gila Monster Roofing LLC","54005: Roof repair Exp",1298697,"Bill for Roofing inspection and repairs","$1,200.00",12-15-2026,Yes
-"21274 E. Roundup Way","21274 E. Roundup Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298697,"Markup: Bill for Roofing inspection and repairs",$120.00,12-15-2026,No
+"21274 E. Roundup Way","21274 E. Roundup Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298697,"Markup: Bill for Roofing inspection and repairs",$120.00,12-15-2026,Yes
 "16215 N 16th St","16215 N 16th St","De La H Cleaning LLC","51500: Cleaning Expense",1298698,"bill for light cleaning for 11/30",$192.28,12-08-2026,Yes
-"16215 N 16th St","16215 N 16th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298698,"Markup: bill for light cleaning for 11/30",$19.23,12-08-2026,No
+"16215 N 16th St","16215 N 16th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298698,"Markup: bill for light cleaning for 11/30",$19.23,12-08-2026,Yes
 "2756 E Rakestraw Ln","2756 E Rakestraw Ln","De La H Cleaning LLC","51504: Deep Cleaning Exp",1298702,"Deep cleaning-3 bedrooms",$321.30,12-08-2026,Yes
-"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298702,"Markup: Deep cleaning-3 bedrooms",$35.70,12-08-2026,No
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298702,"Markup: Deep cleaning-3 bedrooms",$35.70,12-08-2026,Yes
 "826 E 4th Place",,"Dante Dimas","55000: Landscaping Expense",1298703,"bill for monthly landscaping service",$60.00,12-15-2026,Yes
-"826 E 4th Place",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1298703,"Markup: bill for monthly landscaping service",$6.00,12-15-2026,No
+"826 E 4th Place",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1298703,"Markup: bill for monthly landscaping service",$6.00,12-15-2026,Yes
 "828 E Junction",,"All American Garage Door Services","53755: Garage Door Repair",1298704,"bill for garage door is not working properly",$296.00,12-10-2026,Yes
-"828 E Junction",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1298704,"Markup: bill for garage door is not working properly",$29.60,12-10-2026,No
-"26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 4","Satisfied Plumbing LLC","58000: Plumbing Expense",1298708,"pipe is leaking and sewage coming out in the yard",$650.00,12-15-2026,No
-"26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 4","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298708,"Markup: pipe is leaking and sewage coming out in the yard",$65.00,12-15-2026,No
+"828 E Junction",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1298704,"Markup: bill for garage door is not working properly",$29.60,12-10-2026,Yes
+"26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 4","Satisfied Plumbing LLC","58000: Plumbing Expense",1298708,"pipe is leaking and sewage coming out in the yard",$650.00,12-15-2026,Yes
+"26 W 6Th Pl Units 1 - 4","26 W 6Th Pl Unit 4","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298708,"Markup: pipe is leaking and sewage coming out in the yard",$65.00,12-15-2026,Yes
 "11429 W Madero Dr","11429 W Madero Dr","AMP Cleaning Services","51504: Deep Cleaning Exp",1298709,"Bill for Deep cleaning 3b- before 12/15",$396.30,12-13-2026,Yes
-"11429 W Madero Dr","11429 W Madero Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298709,"Markup: Bill for Deep cleaning 3b- before 12/15",$39.63,12-13-2026,No
+"11429 W Madero Dr","11429 W Madero Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298709,"Markup: Bill for Deep cleaning 3b- before 12/15",$39.63,12-13-2026,Yes
 "19009 N 6th St","19009 N 6th St","De La H Cleaning LLC","51504: Deep Cleaning Exp",1298710,"Bill for Deep cleaning 3 b for 12/14",$314.16,12-12-2026,Yes
-"19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298710,"Markup: Bill for Deep cleaning 3 b for 12/14",$31.42,12-12-2026,No
+"19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298710,"Markup: Bill for Deep cleaning 3 b for 12/14",$31.42,12-12-2026,Yes
 "19009 N 6th St","19009 N 6th St","Affordable Appliance Repair","50759: Appliance service call",1298711,"Bill for APPLIANCE SERVICE CALL - Refrigerator",$139.00,12-14-2026,Yes
-"19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298711,"Markup: Bill for APPLIANCE SERVICE CALL - Refrigerator",$13.90,12-14-2026,No
+"19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298711,"Markup: Bill for APPLIANCE SERVICE CALL - Refrigerator",$13.90,12-14-2026,Yes
 "25873 W. Miami Street","25873 W. Miami Street","Plumbing Vine","58000: Plumbing Expense",1298713,"Trip Charges - reported slab leak",$59.00,12-15-2026,No
 "25873 W. Miami Street","25873 W. Miami Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298713,"Markup: Trip Charges - reported slab leak",$5.90,12-15-2026,No
 "3058 East Michelle Way","3058 East Michelle Way","Pacience Venne","51504: Deep Cleaning Exp",1298727,"Bill for Deep cleaning and Wall cleaning 3 beds for 12/13",$470.00,12-14-2026,Yes
-"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298727,"Markup: Bill for Deep cleaning and Wall cleaning 3 beds for 12/13",$47.00,12-14-2026,No
+"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1298727,"Markup: Bill for Deep cleaning and Wall cleaning 3 beds for 12/13",$47.00,12-14-2026,Yes
 "802 W Fairlane Ct","802 W Fairlane Ct","Apartment Resurfacing","54000: General Construction Expense",1299168,"Bill to refinish the kitchen countertop",$682.00,12-04-2026,Yes
-"802 W Fairlane Ct","802 W Fairlane Ct","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299168,"Markup: Bill to refinish the kitchen countertop",$68.20,12-04-2026,No
-"414-416 E 9th St","T25-038 1 - 414 E 9th St","Cool Command","50252: AC General Repairs Exp",1299181,"bill for heater is not heating",$900.72,12-15-2026,No
-"414-416 E 9th St","T25-038 1 - 414 E 9th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299181,"Markup: bill for heater is not heating",$90.07,12-15-2026,No
-"T26-029 - 6332 N Barcelona Ln #508","T26-029 - 6332 N Barcelona Ln #508","Cool Command","58006: Toilet repair Exp",1299185,"toilet is leaking to the apartment below",$288.66,12-15-2026,No
-"T26-029 - 6332 N Barcelona Ln #508","T26-029 - 6332 N Barcelona Ln #508","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299185,"Markup: toilet is leaking to the apartment below",$28.87,12-15-2026,No
-"T25-056 - 1716 E Mitchell St","T25-056 - 1716 E Mitchell St","Cool Command","40251: AC General Repairs Income",1299238,"bill for heater is not heating",$359.30,12-15-2026,No
-"T25-056 - 1716 E Mitchell St","T25-056 - 1716 E Mitchell St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299238,"Markup: bill for heater is not heating",$35.93,12-15-2026,No
+"802 W Fairlane Ct","802 W Fairlane Ct","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299168,"Markup: Bill to refinish the kitchen countertop",$68.20,12-04-2026,Yes
+"414-416 E 9th St","T25-038 1 - 414 E 9th St","Cool Command","50252: AC General Repairs Exp",1299181,"bill for heater is not heating",$900.72,12-15-2026,Yes
+"414-416 E 9th St","T25-038 1 - 414 E 9th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299181,"Markup: bill for heater is not heating",$90.07,12-15-2026,Yes
+"T26-029 - 6332 N Barcelona Ln #508","T26-029 - 6332 N Barcelona Ln #508","Cool Command","58006: Toilet repair Exp",1299185,"toilet is leaking to the apartment below",$288.66,12-15-2026,Yes
+"T26-029 - 6332 N Barcelona Ln #508","T26-029 - 6332 N Barcelona Ln #508","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299185,"Markup: toilet is leaking to the apartment below",$28.87,12-15-2026,Yes
+"T25-056 - 1716 E Mitchell St","T25-056 - 1716 E Mitchell St","Cool Command","40251: AC General Repairs Income",1299238,"bill for heater is not heating",$359.30,12-15-2026,Yes
+"T25-056 - 1716 E Mitchell St","T25-056 - 1716 E Mitchell St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299238,"Markup: bill for heater is not heating",$35.93,12-15-2026,Yes
 "T25-083 - 10728 W Embrey Dr","T25-083 - 10728 W Embrey Dr","Tucson Plumbing Solutions, LLC","58000: Plumbing Expense",1299248,"bill for exterior water leak",$183.50,12-15-2026,Yes
-"T25-083 - 10728 W Embrey Dr","T25-083 - 10728 W Embrey Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299248,"Markup: bill for exterior water leak",$18.35,12-15-2026,No
-"T25-006 - 1709 N Village Dr","T25-006 - 1709 N Village Dr","Cool Command","50252: AC General Repairs Exp",1299262,"bill for heater is not heating",$400.97,12-15-2026,No
-"T25-006 - 1709 N Village Dr","T25-006 - 1709 N Village Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299262,"Markup: bill for heater is not heating",$40.10,12-15-2026,No
+"T25-083 - 10728 W Embrey Dr","T25-083 - 10728 W Embrey Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299248,"Markup: bill for exterior water leak",$18.35,12-15-2026,Yes
+"T25-006 - 1709 N Village Dr","T25-006 - 1709 N Village Dr","Cool Command","50252: AC General Repairs Exp",1299262,"bill for heater is not heating",$400.97,12-15-2026,Yes
+"T25-006 - 1709 N Village Dr","T25-006 - 1709 N Village Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299262,"Markup: bill for heater is not heating",$40.10,12-15-2026,Yes
 Wood,Wood,"Tropical Air","50252: AC General Repairs Exp",1299285,"bill for heater not working",$296.00,12-16-2026,Yes
-Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1299285,"Markup: bill for heater not working",$29.60,12-16-2026,No
+Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1299285,"Markup: bill for heater not working",$29.60,12-16-2026,Yes
 "602 S Neely St","602 S Neely St",Junkernaut,"51503: Trash out Exp",1299294,"Dismantle and removal of a trampoline",$125.00,12-14-2026,No
 "602 S Neely St","602 S Neely St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299294,"Markup: Dismantle and removal of a trampoline",$12.50,12-14-2026,No
-"2647 S Stewart","2647 S Stewart","Dante Dimas","51501: Carpet Cleaning",1299302,"Carpet cleaning. 3 rooms, closet and 2 area rugs",$340.00,12-15-2026,No
-"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299302,"Markup: Carpet cleaning. 3 rooms, closet and 2 area rugs",$34.00,12-15-2026,No
+"2647 S Stewart","2647 S Stewart","Dante Dimas","51501: Carpet Cleaning",1299302,"Carpet cleaning. 3 rooms, closet and 2 area rugs",$340.00,12-15-2026,Yes
+"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299302,"Markup: Carpet cleaning. 3 rooms, closet and 2 area rugs",$34.00,12-15-2026,Yes
 "25873 W. Miami Street","25873 W. Miami Street","Plumbing Vine","58000: Plumbing Expense",1299311,"Electronic Leak Detection",$659.00,12-16-2026,No
 "25873 W. Miami Street","25873 W. Miami Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299311,"Markup: Electronic Leak Detection",$65.90,12-16-2026,No
-"T25-088 - 6229 E Fairmount","T25-088 - 6229 E Fairmount","Cool Command","51504: Deep Cleaning Exp",1299314,"Bill for Organic Growth In Bathroom, Organic Growth In Master Closet",$211.12,12-15-2026,No
-"T25-088 - 6229 E Fairmount","T25-088 - 6229 E Fairmount","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299314,"Markup: Bill for Organic Growth In Bathroom, Organic Growth In Master Closet",$21.11,12-15-2026,No
-"T25-065 - 3636 E Felix Blvd","T25-065 - 3636 E Felix Blvd","Cool Command","50252: AC General Repairs Exp",1299320,"bill for heater is not turning on",$300.98,12-15-2026,No
-"T25-065 - 3636 E Felix Blvd","T25-065 - 3636 E Felix Blvd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299320,"Markup: bill for heater is not turning on",$30.10,12-15-2026,No
-"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Boyd Brothers Renovation","59249: Turn over",1299871,"bill for turnover work","$1,504.96",12-15-2026,No
-"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299871,"Markup: bill for turnover work",$150.50,12-15-2026,No
+"T25-088 - 6229 E Fairmount","T25-088 - 6229 E Fairmount","Cool Command","51504: Deep Cleaning Exp",1299314,"Bill for Organic Growth In Bathroom, Organic Growth In Master Closet",$211.12,12-15-2026,Yes
+"T25-088 - 6229 E Fairmount","T25-088 - 6229 E Fairmount","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299314,"Markup: Bill for Organic Growth In Bathroom, Organic Growth In Master Closet",$21.11,12-15-2026,Yes
+"T25-065 - 3636 E Felix Blvd","T25-065 - 3636 E Felix Blvd","Cool Command","50252: AC General Repairs Exp",1299320,"bill for heater is not turning on",$300.98,12-15-2026,Yes
+"T25-065 - 3636 E Felix Blvd","T25-065 - 3636 E Felix Blvd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299320,"Markup: bill for heater is not turning on",$30.10,12-15-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Boyd Brothers Renovation","59249: Turn over",1299871,"bill for turnover work","$1,504.96",12-15-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","6600: Vendor Markup Expense",1299871,"Markup: bill for turnover work",$150.50,12-15-2026,Yes
 "3333 W 8th",,"NexLvl Services","58000: Plumbing Expense",#86310,"Women’s shower cartridge and trim repair",$402.50,12-03-2026,No
 "1925 W Village Dr Units 1-4","1925 W Village Dr Unit 3",APS,"59501: Electric Utility Expense","0662900163 11/26","0662900163 11/26",$109.58,12-16-2026,Yes
 ,,"Rosenbaum Realty Group","5002: Bill Back to RRG",10580,"Office internet",$100.00,12-17-2026,No
@@ -3242,7 +3237,7 @@ Wood,Wood,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1299285,"Markup
 "3333 W 8th",,"Rosenbaum Realty Group","5002: Bill Back to RRG",10586,"Tyson Anderson -10/2026 Insurance - Thatcher",$566.45,12-17-2026,No
 "3333 W 8th",,"Rosenbaum Realty Group","5002: Bill Back to RRG",10586,"Yzabel - 10/2026 Insurance - Thatcher",$566.45,12-17-2026,No
 "3333 W 8th",,"Rosenbaum Realty Group","5002: Bill Back to RRG",10586,"Tevin Keith - 10/2026 Insurance - Thatcher",$522.79,12-17-2026,No
-"529 E 6Th Dr","529 E 6Th Dr #3","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-01-2026,No
+"529 E 6Th Dr","529 E 6Th Dr #3","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-01-2026,Yes
 "8580 W Monaco Blvd.",,APS,"59501: Electric Utility Expense","6878419337 12/26","6878419337 12/26",$27.20,12-10-2026,Yes
 "T25-037 2 - 4650 East 17th Street","T25-037 3 - 4652 1/2 E17th","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2650768979 12/26","2650768979 12/26",$23.74,12-14-2026,Yes
 "47662 W Mellen Ln","47662 W Mellen Ln","South Maricopa Fire Association","53010: HOA Exp","QTR Assessment 2071490","QTR Assessment 2071490",$100.00,12-17-2026,No
@@ -3251,8 +3246,8 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","5002: Bill Back t
 "3333 W 8th St Thatcher Gym","3333 W 8th St Thatcher Gym","Rosenbaum Realty Group","5002: Bill Back to RRG",10589,"THATCHERGYM | Cleaning Supplies",$137.40,12-17-2026,No
 "7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave",APS,"59501: Electric Utility Expense","1799506158 12/26","1799506158 12/26",$60.49,12-11-2026,Yes
 "T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$650.00,12-18-2026,No
-"465 W Ivyglen St Building 6","Unit 212","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-17-2026,No
-"1338 E Cinnabar Ave","Unit 1","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-17-2026,No
+"465 W Ivyglen St Building 6","Unit 212","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-17-2026,Yes
+"1338 E Cinnabar Ave","Unit 1","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-17-2026,Yes
 "820 E Junction","820 E Junction St","Arizona Water Company","59506: Water Utility Expense","100130125 11/26","100130125 11/26",$118.77,12-01-2026,Yes
 "820 E Junction","820 E Junction St","Arizona Water Company","59506: Water Utility Expense","100130125 12/26","100130125 12/26",$41.11,12-17-2026,Yes
 "820 E Junction","820 E Junction St","Arizona Water Company","53026: Convenience Fee Exp","100130125 12/26",,$0.35,12-17-2026,Yes
@@ -3268,9 +3263,9 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","5002: Bill Back t
 "1495 E. 29th Ave","1495 E 29th Ave Apt 3","Apache Junction Water District","59506: Water Utility Expense","108244-12863 12/26","108244-12863 12/26",$65.92,12-09-2026,Yes
 "10th ave AJ",,"Apache Junction Water District","59506: Water Utility Expense","108244-11506 12/26","108244-11506 12/26",$186.48,12-09-2026,Yes
 "1414 E 25th Ave",,"Apache Junction Water District","59506: Water Utility Expense","108244-12756 12/26","108244-12756 12/26",$233.49,12-09-2026,Yes
-"1115 South Tiago Drive","1115 South Tiago Drive","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-18-2026,No
-"330 North Fresno Street","330 North Fresno Street","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-18-2026,No
-"3333 W 8th St Bld E","3333 W 8th St Bld E - E09","B&D Air Conditioning","50252: AC General Repairs Exp",058466,"DIAGNOSTIC APARTMENT COMPLEX",$95.00,12-09-2026,No
+"1115 South Tiago Drive","1115 South Tiago Drive","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-18-2026,Yes
+"330 North Fresno Street","330 North Fresno Street","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-18-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E09","B&D Air Conditioning","50252: AC General Repairs Exp",058466,"DIAGNOSTIC APARTMENT COMPLEX",$95.00,12-09-2026,Yes
 "414-416 E 9th St","T25-038 2 - 416 E 9th St","City of Tucson","59504: Trash Utility Expense","1339999-42502 12/26","1339999-42502 12/26",$28.20,12-10-2026,Yes
 "1718 E 6th Ave","1726 E 6th Ave","City of Mesa","59506: Water Utility Expense","991150-152682 12/26","991150-152682 12/26",$139.49,12-17-2026,Yes
 "1718 E 6th Ave","1726 E 6th Ave","City of Mesa","59503: Sewer Utility Expense","991150-152682 12/26","991150-152682 12/26",$141.46,12-17-2026,Yes
@@ -3286,33 +3281,33 @@ Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","5002: Bill Back t
 "1702 E 6th Ave","1716 E 6th Ave","City of Mesa","59506: Water Utility Expense","991150-152275 12/26","991150-152275 12/26",$87.45,12-17-2026,Yes
 "1702 E 6th Ave","1716 E 6th Ave","City of Mesa","59503: Sewer Utility Expense","991150-152275 12/26","991150-152275 12/26",$78.76,12-17-2026,Yes
 "1702 E 6th Ave","1716 E 6th Ave","City of Mesa","59504: Trash Utility Expense","991150-152275 12/26","991150-152275 12/26",$265.16,12-17-2026,Yes
-"644 S Mesa Dr",,"Dante Dimas","55000: Landscaping Expense",1301381,"Bill for Monthly Landscaping Service",$150.00,12-17-2026,No
-"644 S Mesa Dr",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1301381,"Markup: Bill for Monthly Landscaping Service",$15.00,12-17-2026,No
-"529 E 6Th Dr","529 E 6Th Dr #1","Affordable Appliance Repair","50756: Stove Repair Exp",1301383,"Bill for Stove Diagnostic",$89.00,12-16-2026,No
-"529 E 6Th Dr","529 E 6Th Dr #1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301383,"Markup: Bill for Stove Diagnostic",$8.90,12-16-2026,No
-"13295 S Durango Rd","13295 S Durango Rd Unit 3","Pacience Venne","59249: Turn over",1301386,"Pre turnover clean pest and bio",$450.00,12-17-2026,No
-"13295 S Durango Rd","13295 S Durango Rd Unit 3","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301386,"Markup: Pre turnover clean pest and bio",$45.00,12-17-2026,No
-"9013 W Oneida Dr","9013 W Oneida Dr","Dante Dimas","55004: Landscaping One Time",1301391,"Landscaping front and back",$286.00,12-16-2026,No
-"9013 W Oneida Dr","9013 W Oneida Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301391,"Markup: Landscaping front and back",$28.60,12-16-2026,No
-"9013 W Oneida Dr","9013 W Oneida Dr","Dante Dimas","51501: Carpet Cleaning",1301397,"bill for carpet cleaning",$110.00,12-16-2026,No
-"9013 W Oneida Dr","9013 W Oneida Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301397,"Markup: bill for carpet cleaning",$11.00,12-16-2026,No
-"410 E 9th Ave","410 E 9th Ave Apt 20","Arise Plumbing","58000: Plumbing Expense",1301412,"Bill for Shower/ Plumbing Repairs Diagnostic Fee",$100.00,12-16-2026,No
-"410 E 9th Ave","410 E 9th Ave Apt 20","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301412,"Markup: Bill for Shower/ Plumbing Repairs Diagnostic Fee",$10.00,12-16-2026,No
-"T26-044 - 6912 W Star Garden Way","T26-044 - 6912 W Star Garden Way","Desert Ground Solutions","55000: Landscaping Expense",1301413,"Bill for 1x Yard Clean Up and Disinfect (pet waste)",$220.00,12-17-2026,No
-"T26-044 - 6912 W Star Garden Way","T26-044 - 6912 W Star Garden Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301413,"Markup: Bill for 1x Yard Clean Up and Disinfect (pet waste)",$22.00,12-17-2026,No
-"3058 East Michelle Way","3058 East Michelle Way","Dante Dimas","55000: Landscaping Expense",1301414,"Patch carpets and landscaping front and back",$630.00,12-17-2026,No
-"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301414,"Markup: Patch carpets and landscaping front and back",$63.00,12-17-2026,No
+"644 S Mesa Dr",,"Dante Dimas","55000: Landscaping Expense",1301381,"Bill for Monthly Landscaping Service",$150.00,12-17-2026,Yes
+"644 S Mesa Dr",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1301381,"Markup: Bill for Monthly Landscaping Service",$15.00,12-17-2026,Yes
+"529 E 6Th Dr","529 E 6Th Dr #1","Affordable Appliance Repair","50756: Stove Repair Exp",1301383,"Bill for Stove Diagnostic",$89.00,12-16-2026,Yes
+"529 E 6Th Dr","529 E 6Th Dr #1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301383,"Markup: Bill for Stove Diagnostic",$8.90,12-16-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd Unit 3","Pacience Venne","59249: Turn over",1301386,"Pre turnover clean pest and bio",$450.00,12-17-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd Unit 3","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301386,"Markup: Pre turnover clean pest and bio",$45.00,12-17-2026,Yes
+"9013 W Oneida Dr","9013 W Oneida Dr","Dante Dimas","55004: Landscaping One Time",1301391,"Landscaping front and back",$286.00,12-16-2026,Yes
+"9013 W Oneida Dr","9013 W Oneida Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301391,"Markup: Landscaping front and back",$28.60,12-16-2026,Yes
+"9013 W Oneida Dr","9013 W Oneida Dr","Dante Dimas","51501: Carpet Cleaning",1301397,"bill for carpet cleaning",$110.00,12-16-2026,Yes
+"9013 W Oneida Dr","9013 W Oneida Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301397,"Markup: bill for carpet cleaning",$11.00,12-16-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 20","Arise Plumbing","58000: Plumbing Expense",1301412,"Bill for Shower/ Plumbing Repairs Diagnostic Fee",$100.00,12-16-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 20","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301412,"Markup: Bill for Shower/ Plumbing Repairs Diagnostic Fee",$10.00,12-16-2026,Yes
+"T26-044 - 6912 W Star Garden Way","T26-044 - 6912 W Star Garden Way","Desert Ground Solutions","55000: Landscaping Expense",1301413,"Bill for 1x Yard Clean Up and Disinfect (pet waste)",$220.00,12-17-2026,Yes
+"T26-044 - 6912 W Star Garden Way","T26-044 - 6912 W Star Garden Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301413,"Markup: Bill for 1x Yard Clean Up and Disinfect (pet waste)",$22.00,12-17-2026,Yes
+"3058 East Michelle Way","3058 East Michelle Way","Dante Dimas","55000: Landscaping Expense",1301414,"Patch carpets and landscaping front and back",$630.00,12-17-2026,Yes
+"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301414,"Markup: Patch carpets and landscaping front and back",$63.00,12-17-2026,Yes
 "235 N 22nd Pl Unit 549","235 N 22nd Pl Unit 549","Arise Plumbing","58000: Plumbing Expense",1301416,"Bill for The Kitchen Sink Is Clogged Drain clearing - branch line",$175.00,12-16-2026,No
 "235 N 22nd Pl Unit 549","235 N 22nd Pl Unit 549","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301416,"Markup: Bill for The Kitchen Sink Is Clogged Drain clearing - branch line",$17.50,12-16-2026,No
-"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Desert Ground Solutions","55002: Trimming bushes and trees Exp",1301418,"Bill for Tree Trimming",$275.00,12-17-2026,No
-"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301418,"Markup: Bill for Tree Trimming",$27.50,12-17-2026,No
+"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Desert Ground Solutions","55002: Trimming bushes and trees Exp",1301418,"Bill for Tree Trimming",$275.00,12-17-2026,Yes
+"T25-072 - 5656 32nd","T25-072 - 5656 32nd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1301418,"Markup: Bill for Tree Trimming",$27.50,12-17-2026,Yes
 "2625 N Alvernon Way","T25-015 1 - 2625 N Alvernon Way A1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2837304122 12/26","2837304122 12/26",$53.88,12-18-2026,Yes
 "2625 N Alvernon Way","T25-015 1 - 2625 N Alvernon Way A1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2837304122 12/26","2837304122 12/26",$93.04,12-18-2026,Yes
 "2625 N Alvernon Way","T25-015 11 - 2625 N Alvernon Way C3","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2837304122 12/26","2837304122 12/26",$67.24,12-18-2026,Yes
 "2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2837304122 12/26","2837304122 12/26",$28.32,12-18-2026,Yes
 "2625 N Alvernon Way",,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2837304122 12/26","2837304122 12/26 for D1",$60.40,12-18-2026,Yes
 "2625 N Alvernon Way",,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2837304122 12/26","Previous balance,",$565.62,12-18-2026,Yes
-"704 W 11Th St","704 W 11Th St Unit B",APS,"59501: Electric Utility Expense","1682773634 12/26","1682773634 12/26",$2.83,12-12-2026,No
+"704 W 11Th St","704 W 11Th St Unit B",APS,"59501: Electric Utility Expense","1682773634 12/26","1682773634 12/26",$2.83,12-12-2026,Yes
 "Fountain St","825 E Fountain St","City of Mesa","59506: Water Utility Expense","991150-129740 12/26","991150-129740 12/26",$109.17,12-16-2026,Yes
 "Fountain St","825 E Fountain St","City of Mesa","59503: Sewer Utility Expense","991150-129740 12/26","991150-129740 12/26",$103.85,12-16-2026,Yes
 "Fountain St","825 E Fountain St","City of Mesa","59504: Trash Utility Expense","991150-129740 12/26","991150-129740 12/26",$115.29,12-16-2026,Yes
@@ -3343,4 +3338,465 @@ Fairfield,,"City of Mesa","59504: Trash Utility Expense","991150-112014 12/26","
 "360 E 6th Ave",,"City of Mesa","59506: Water Utility Expense","991150-111818 12/26","991150-111818 12/26",$161.22,12-09-2026,Yes
 "360 E 6th Ave",,"City of Mesa","59503: Sewer Utility Expense","991150-111818 12/26","991150-111818 12/26",$166.55,12-09-2026,Yes
 "360 E 6th Ave",,"City of Mesa","59504: Trash Utility Expense","991150-111818 12/26","991150-111818 12/26",$151.28,12-09-2026,Yes
-Totals,,,,,,"$310,229.00",,
+"644 S Mesa Dr","654 South Mesa Drive","City of Mesa","59501: Electric Utility Expense","991150-124363 12/26","991150-124363 12/26",$27.01,12-09-2026,Yes
+"644 S Mesa Dr","654 South Mesa Drive","City of Mesa","59502: Gas Utility Expense","991150-124363 12/26","991150-124363 12/26",$35.63,12-09-2026,Yes
+"1741 East Pepper Cir",,"City of Mesa","59506: Water Utility Expense","991150-153215 12/26","991150-153215 12/26",$149.96,12-18-2026,Yes
+"1741 East Pepper Cir",,"City of Mesa","59503: Sewer Utility Expense","991150-153215 12/26","991150-153215 12/26",$147.74,12-18-2026,Yes
+"1741 East Pepper Cir",,"City of Mesa","59504: Trash Utility Expense","991150-153215 12/26","991150-153215 12/26",$151.28,12-18-2026,Yes
+"410 E 9th Ave","Unit 5","City of Mesa","59501: Electric Utility Expense","991150-112078 12/26","991150-112078 12/26",$45.02,12-14-2026,Yes
+"410 E 9th Ave",,"City of Mesa","59501: Electric Utility Expense","991150-112062 12/26","991150-112062 12/26",$26.88,12-14-2026,Yes
+"410 E 9th Ave",,"City of Mesa","59506: Water Utility Expense","991150-112062 12/26","991150-112062 12/26",$739.81,12-14-2026,Yes
+"410 E 9th Ave",,"City of Mesa","59503: Sewer Utility Expense","991150-112062 12/26","991150-112062 12/26",$632.12,12-14-2026,Yes
+"410 E 9th Ave",,"City of Mesa","59504: Trash Utility Expense","991150-112062 12/26","991150-112062 12/26",$651.92,12-14-2026,Yes
+"4837 E Caballero Circle","4837 E Caballero Cir Apt 3","City of Mesa","59506: Water Utility Expense","991150-179815 12/26","991150-179815 12/26",$35.71,12-01-2026,Yes
+"4837 E Caballero Circle","4837 E Caballero Cir Apt 3","City of Mesa","59503: Sewer Utility Expense","991150-179815 12/26","991150-179815 12/26",$40.89,12-01-2026,Yes
+"4837 E Caballero Circle","4837 E Caballero Cir Apt 3","City of Mesa","59504: Trash Utility Expense","991150-179815 12/26","991150-179815 12/26",$43.31,12-01-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Town of Gilbert","59506: Water Utility Expense","00552402-075696 11/26","00552402-075696 11/26",$48.16,12-01-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Town of Gilbert","59503: Sewer Utility Expense","00552402-075696 11/26","00552402-075696 11/26",$68.80,12-01-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Town of Gilbert","59504: Trash Utility Expense","00552402-075696 11/26","00552402-075696 11/26",$32.10,12-01-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Town of Gilbert","59506: Water Utility Expense","00552402-075696 12/26","00552402-075696 12/26",$48.16,12-21-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Town of Gilbert","59503: Sewer Utility Expense","00552402-075696 12/26","00552402-075696 12/26",$68.80,12-21-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Town of Gilbert","59504: Trash Utility Expense","00552402-075696 12/26","00552402-075696 12/26",$37.10,12-21-2026,Yes
+Weber,"1001 E Weber Dr","City of Tempe","59506: Water Utility Expense","6899536146 12/26","6899536146 12/26",$43.61,12-15-2026,Yes
+Weber,"1001 E Weber Dr","City of Tempe","59503: Sewer Utility Expense","6899536146 12/26","6899536146 12/26",$26.21,12-15-2026,Yes
+Weber,"1001 E Weber Dr","City of Tempe","59504: Trash Utility Expense","6899536146 12/26","6899536146 12/26",$69.02,12-15-2026,Yes
+"10758 W Carousel Dr","10758 W Carousel Dr Unit B",APS,"59501: Electric Utility Expense","2010552115 12/26","2010552115 12/26",$37.88,12-14-2026,Yes
+"11094 W Arvada Dr","11094 W Arvada Dr",APS,"59501: Electric Utility Expense","0000810477 12/26","0000810477 12/26",$44.09,12-09-2026,Yes
+"733 Morris Cir",,"City of Mesa","59501: Electric Utility Expense","991150-127330 12/26","991150-127330 12/26",$10.49,12-08-2026,Yes
+"733 Morris Cir",,"City of Mesa","59506: Water Utility Expense","991150-127330 12/26","991150-127330 12/26",$296.04,12-08-2026,Yes
+"733 Morris Cir",,"City of Mesa","59503: Sewer Utility Expense","991150-127330 12/26","991150-127330 12/26",$167.93,12-08-2026,Yes
+"845 N Date",,"City of Mesa","59506: Water Utility Expense","837204-130635 12/26","837204-130635 12/26",$144.70,12-04-2026,Yes
+"845 N Date",,"City of Mesa","59503: Sewer Utility Expense","837204-130635 12/26","837204-130635 12/26",$141.46,12-04-2026,Yes
+"845 N Date",,"City of Mesa","59504: Trash Utility Expense","837204-130635 12/26","837204-130635 12/26",$151.28,12-04-2026,Yes
+"112 W Inglewood","Unit 2","City of Mesa","59506: Water Utility Expense","814800-271568 12/26","814800-271568 12/26",$35.73,12-04-2026,Yes
+"112 W Inglewood","Unit 2","City of Mesa","59503: Sewer Utility Expense","814800-271568 12/26","814800-271568 12/26",$27.96,12-04-2026,Yes
+"112 W Inglewood","Unit 2","City of Mesa","59504: Trash Utility Expense","814800-271568 12/26","814800-271568 12/26",$43.31,12-04-2026,Yes
+"112 W Inglewood","Unit 4","City of Mesa","59506: Water Utility Expense","991150-102671 12/26","991150-102671 12/26",$44.16,12-04-2026,Yes
+"112 W Inglewood","Unit 4","City of Mesa","59503: Sewer Utility Expense","991150-102671 12/26","991150-102671 12/26",$35.39,12-04-2026,Yes
+"112 W Inglewood","Unit 4","City of Mesa","59504: Trash Utility Expense","991150-102671 12/26","991150-102671 12/26",$43.31,12-04-2026,Yes
+"112 W Inglewood","Unit 3","City of Mesa","59506: Water Utility Expense","991150-271569 12/26","991150-271569 12/26",$54.78,12-04-2026,Yes
+"112 W Inglewood","Unit 3","City of Mesa","59503: Sewer Utility Expense","991150-271569 12/26","991150-271569 12/26",$27.96,12-04-2026,Yes
+"112 W Inglewood","Unit 3","City of Mesa","59504: Trash Utility Expense","991150-271569 12/26","991150-271569 12/26",$43.31,12-04-2026,Yes
+"550 W 9th St",,"City of Mesa","59506: Water Utility Expense","991150-119645 12/26","991150-119645 12/26",$66.62,12-04-2026,Yes
+"550 W 9th St",,"City of Mesa","59503: Sewer Utility Expense","991150-119645 12/26","991150-119645 12/26",$53.71,12-04-2026,Yes
+"550 W 9th St",,"City of Mesa","59504: Trash Utility Expense","991150-119645 12/26","991150-119645 12/26",$151.28,12-04-2026,Yes
+"737 W 1st ave Mesa",,"City of Mesa","59501: Electric Utility Expense","991150-127641 12/26","991150-127641 12/26",$26.77,12-04-2026,Yes
+"737 W 1st ave Mesa",,"City of Mesa","59506: Water Utility Expense","991150-127641 12/26","991150-127641 12/26",$123.88,12-04-2026,Yes
+"737 W 1st ave Mesa",,"City of Mesa","59503: Sewer Utility Expense","991150-127641 12/26","991150-127641 12/26",$122.67,12-04-2026,Yes
+"737 W 1st ave Mesa",,"City of Mesa","59504: Trash Utility Expense","991150-127641 12/26","991150-127641 12/26",$151.28,12-04-2026,Yes
+"544 W 9th st",,"City of Mesa","59506: Water Utility Expense","991150-118841 12/26","991150-118841 12/26",$118.72,12-04-2026,Yes
+"544 W 9th st",,"City of Mesa","59503: Sewer Utility Expense","991150-118841 12/26","991150-118841 12/26",$110.12,12-04-2026,Yes
+"544 W 9th st",,"City of Mesa","59504: Trash Utility Expense","991150-118841 12/26","991150-118841 12/26",$151.28,12-04-2026,Yes
+"6434 E Alder",,"City of Mesa","59506: Water Utility Expense","991150-186750 12/26","991150-186750 12/26",$122.27,12-02-2026,Yes
+"6434 E Alder",,"City of Mesa","59503: Sewer Utility Expense","991150-186750 12/26","991150-186750 12/26",$110.12,12-02-2026,Yes
+"6434 E Alder",,"City of Mesa","59504: Trash Utility Expense","991150-186750 12/26","991150-186750 12/26",$151.28,12-02-2026,Yes
+"6440 Alder",,"City of Mesa","59506: Water Utility Expense","823293-186790 12/26","823293-186790 12/26",$117.01,12-02-2026,Yes
+"6440 Alder",,"City of Mesa","59503: Sewer Utility Expense","823293-186790 12/26","823293-186790 12/26",$110.12,12-02-2026,Yes
+"6440 Alder",,"City of Mesa","59504: Trash Utility Expense","823293-186790 12/26","823293-186790 12/26",$151.28,12-02-2026,Yes
+"931 W Martin Rd","931 W Martin Rd","Quantohm Electric","52500: Electrical Expense",1303355,"Bill for Electrical work","$1,535.00",12-18-2026,No
+"931 W Martin Rd","931 W Martin Rd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1303355,"Markup: Bill for Electrical work",$307.00,12-18-2026,No
+"6446 E Alder",,"City of Mesa","59506: Water Utility Expense","991150-186846 12/26","991150-186846 12/26",$85.73,12-02-2026,Yes
+"6446 E Alder",,"City of Mesa","59503: Sewer Utility Expense","991150-186846 12/26","991150-186846 12/26",$78.76,12-02-2026,Yes
+"6446 E Alder",,"City of Mesa","59504: Trash Utility Expense","991150-186846 12/26","991150-186846 12/26",$151.28,12-02-2026,Yes
+"623 W Guadalupe Rd","Unit 268","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-21-2026,Yes
+"Boulder AJ","10550 (A)",SRP,"59501: Electric Utility Expense","956-148-000 12/26","956-148-000 12/26",$107.45,12-11-2026,Yes
+"1746 E Desert Moon Trl","1746 E Desert Moon Trl",SRP,"59501: Electric Utility Expense","911-270-104 12.26","911-270-104 12.26",$21.26,12-10-2026,Yes
+"1718 E 6th Ave","1718 E 6th Ave",SRP,"59501: Electric Utility Expense","282-544-009 12/26","282-544-009 12/26",$136.94,12-15-2026,Yes
+"1750 E 6th Ave",1750,SRP,"59501: Electric Utility Expense","515-447-008 12.26","515-447-008 12.26",$35.37,12-15-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave",SRP,"59501: Electric Utility Expense","570-105-004 12/26","570-105-004 12/26",$36.14,12-15-2026,Yes
+"1742 E 6th ave","1746 E 6th Ave",SRP,"59501: Electric Utility Expense","138-120-103 12/26","138-120-103 12/26",$28.77,12-15-2026,Yes
+"410 E 9th Ave","Unit 5","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$540.00,12-28-2026,No
+"4837 E Caballero Circle","4837 E Caballero Cir Apt 3","Rosenbaum Realty Group","6200: Lease Fee Expense",,"Lease Fee",$625.00,12-28-2026,No
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln",SRP,"59501: Electric Utility Expense","923-520-109 12/26","923-520-109 12/26",$61.48,12-17-2026,Yes
+"756 E. Granada Avenue","756 E. Granada Avenue","Apache Junction Water District","59506: Water Utility Expense","108244-12215 12/26","108244-12215 12/26",$38.92,12-09-2026,No
+"704 W 11Th St","704 W 11Th St Unit A",APS,"59501: Electric Utility Expense","2194091913 12/26","2194091913 12/26",$24.37,12-16-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court",SRP,"59501: Electric Utility Expense","845-630-109 12/26 Final","845-630-109 12/26 Final",$43.32,12-21-2026,Yes
+"38095 W Cannataro Ln","38095 W Cannataro Ln","Electrical District #3","59501: Electric Utility Expense","364395 12/26","364395 12/26",$35.36,12-14-2026,No
+"860 E Brown Rd Units 21 - 24","860 E Brown Rd Unit 22","City of Mesa","59502: Gas Utility Expense","991150-131269 12/26","991150-131269 12/26",$46.35,12-16-2026,Yes
+"3611 E Glenn St",,"SW Gas - Southwest Gas Corporation","59502: Gas Utility Expense","910005061892 12/26","910005061892 12/26",$57.70,12-21-2026,Yes
+"1976 N Lemon Tree Ln Unit 50","1976 N Lemon Tree Ln Unit 50","City of Chandler","59506: Water Utility Expense","00021897-20230825 12/26","00021897-20230825 12/26",$15.00,12-15-2026,Yes
+"1976 N Lemon Tree Ln Unit 50","1976 N Lemon Tree Ln Unit 50","City of Chandler","59503: Sewer Utility Expense","00021897-20230825 12/26","00021897-20230825 12/26",$33.17,12-15-2026,Yes
+"704 W 11Th St","704 W 11Th St Unit C","Arizona Water Company","59506: Water Utility Expense","100127482 12/26","100127482 12/26",$72.78,12-24-2026,Yes
+"704 W 11Th St","704 W 11Th St Unit C","Arizona Water Company","53026: Convenience Fee Exp","100127482 12/26","100127482 12/26",$0.35,12-24-2026,Yes
+"T25-002 - 1701 North Village Drive","T25-002 - 1701 North Village Drive","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","6125303914 12/26","6125303914 12/26",$25.79,12-16-2026,Yes
+"2625 N Alvernon Way","T25-015 1 - 2625 N Alvernon Way A1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","7342423684 12/26","7342423684 12/26",$41.44,12-21-2026,Yes
+"3136 N Winstel Blvd","T26-030 - 3136 N Winstel Blvd Unit 1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","9409114013 12/26","9409114013 12/26",$36.05,12-15-2026,Yes
+"2625 N Alvernon Way","T25-015 2 - 2625 North Alvernon Way A2","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","6734453338 12/26","6734453338 12/26",$36.68,12-15-2026,Yes
+"2625 N Alvernon Way",,"TEP - Tucson Electric Power Company","59501: Electric Utility Expense","0751292995 12/26","0751292995 12/26",$219.44,12-22-2026,Yes
+"3609 E Glenn St Units 1-3","T26-006 1 - 3609 East Glenn Street Unit 1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2362628652 12/26","2362628652 12/26",$27.48,12-15-2026,Yes
+"1702 E Prince Rd","T25-039 2 - 1702 E Prince Rd #110","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","1004722479 12/26","1004722479 12/26",$146.95,12-15-2026,Yes
+"1702 E Prince Rd","T25-039 3 - 1702 E Prince Rd #120","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","1004722479 12/26","1004722479 12/26",$132.93,12-15-2026,Yes
+"1702 E Prince Rd","T25-039 1 - 1702 E Prince Rd #100","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","1004722479 12/26","1004722479 12/26",$235.23,12-15-2026,Yes
+"4704 E Caballero St","4704 E Caballero St Apt 1","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-22-2026,Yes
+"13295 S Durango Rd","13295 S Durango Rd Unit 2","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-22-2026,Yes
+"6434 E Alder","6434 E Alder Ave Apt 102","Rosenbaum Realty Group","5649: Lease Renewal Fee Expense",,"Lease Renewal Fee",$200.00,12-22-2026,Yes
+"T25-067 - 3939 E Pima St","T25-067 - 3939 E Pima St","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","5820752837 12/26","5820752837 12/26",$44.73,12-22-2026,Yes
+"T25-067 - 3939 E Pima St","T25-067 - 3939 E Pima St","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","5820752837 12/26","5820752837 11/26",$39.75,12-22-2026,Yes
+"T25-067 - 3939 E Pima St","T25-067 - 3939 E Pima St","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","5820752837 12/26","5820752837 10/26",$38.20,12-22-2026,Yes
+"T25-067 - 3939 E Pima St","T25-067 - 3939 E Pima St","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","5820752837 12/26","5820752837 9/26",$38.07,12-22-2026,Yes
+"T25-067 - 3939 E Pima St","T25-067 - 3939 E Pima St","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","5820752837 12/26","5820752837 8/26",$38.80,12-22-2026,Yes
+"T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","338726903 11/26","338726903 11/26",$64.91,12-01-2026,No
+"T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","338726903 11/26","338726903 12/26",$34.52,12-01-2026,No
+"1134 East Curry Road","1134 E Curry Rd Unit B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$56.00,12-22-2026,Yes
+"4603 East Jones Avenue","4603 East Jones Avenue","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$29.30,12-22-2026,Yes
+"4603 East Jones Avenue","4603 East Jones Avenue","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$110.00,12-22-2026,Yes
+"520 E 30th St - Units 1-4","T26-002 2 - 520 E 30Th St Unit 2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$92.80,12-22-2026,No
+"520 E 30th St - Units 1-4","T26-002 2 - 520 E 30Th St Unit 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$140.00,12-22-2026,No
+"520 E 30th St - Units 1-4","T26-002 2 - 520 E 30Th St Unit 2","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,No
+"735 S Stardust Ln","735 S Stardust Ln","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$50.08,12-22-2026,Yes
+"960 N Jay St","960 N Jay St Apt B","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$140.00,12-22-2026,Yes
+"T25-016 - 2627 N Alvernon Way (studio)","T25-016 - 2627 N Alvernon Way (studio)","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"2625 N Alvernon Way","T25-015 8 - 2625 N Alvernon Way B4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$18.16,12-22-2026,No
+"2625 N Alvernon Way","T25-015 8 - 2625 N Alvernon Way B4","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$303.54,12-22-2026,No
+"2625 N Alvernon Way","T25-015 8 - 2625 N Alvernon Way B4","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$339.33,12-22-2026,No
+"2625 N Alvernon Way","T25-015 8 - 2625 N Alvernon Way B4","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,No
+"2625 N Alvernon Way","T25-015 8 - 2625 N Alvernon Way B4","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,No
+"2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$33.54,12-22-2026,No
+"2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$307.39,12-22-2026,No
+"2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$358.50,12-22-2026,No
+"2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,No
+"2625 N Alvernon Way","T25-015 12 - 2625 North Alvernon Way C4","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$55.00,12-22-2026,No
+"1111 N Camilla Blvd Units 1 and 2","T26-061 2 - 1111 N Camilla Blvd Unit 2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$120.00,12-22-2026,No
+"1111 N Camilla Blvd Units 1 and 2","T26-061 2 - 1111 N Camilla Blvd Unit 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$150.00,12-22-2026,No
+"1111 N Camilla Blvd Units 1 and 2","T26-061 2 - 1111 N Camilla Blvd Unit 2","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$25.00,12-22-2026,No
+"1111 N Camilla Blvd Units 1 and 2","T26-061 2 - 1111 N Camilla Blvd Unit 2","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"4212 N 19th St","Unit B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$64.00,12-22-2026,Yes
+"4212 N 19th St","Unit B","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$315.00,12-22-2026,Yes
+"4212 N 19th St","Unit B","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"4212 N 19th St","Unit B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"4212 N 19th St","4212 N 19th St Unit C","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$70.88,12-22-2026,Yes
+"4212 N 19th St","4212 N 19th St Unit C","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$15.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$22.50,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$240.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit C","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit D","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$23.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit D","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$49.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit D","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$140.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit D","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$170.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit D","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$310.00,12-22-2026,Yes
+"8339 W Santa Cruz Blvd","8339 W Santa Cruz Blvd Unit D","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$175.00,12-22-2026,Yes
+"7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$116.00,12-22-2026,Yes
+"7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$328.00,12-22-2026,Yes
+"7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"7872 S John Jacob Astor Ave","7872 S John Jacob Astor Ave","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"12436 S 38th Pl","12436 S 38th Pl","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,Yes
+"40053 North Scott Way","40053 North Scott Way","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$161.70,12-22-2026,Yes
+"40053 North Scott Way","40053 North Scott Way","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$170.00,12-22-2026,Yes
+"40053 North Scott Way","40053 North Scott Way","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$46.00,12-22-2026,Yes
+"40053 North Scott Way","40053 North Scott Way","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"40053 North Scott Way","40053 North Scott Way","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,Yes
+"3810 W Naomi Ln","3810 W Naomi Ln","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$80.28,12-22-2026,Yes
+"3810 W Naomi Ln","3810 W Naomi Ln","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$150.00,12-22-2026,Yes
+"T26-035 - 1126 E Mt. Shibell Dr.","T26-035 - 1126 E Mt. Shibell Dr.","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$35.00,12-22-2026,No
+"T26-035 - 1126 E Mt. Shibell Dr.","T26-035 - 1126 E Mt. Shibell Dr.","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$175.00,12-22-2026,No
+"7653 E Vista Dr","7653 E Vista Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$191.67,12-22-2026,Yes
+"7653 E Vista Dr","7653 E Vista Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-22-2026,Yes
+"7653 E Vista Dr","7653 E Vista Dr","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-22-2026,Yes
+"7653 E Vista Dr","7653 E Vista Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$47.92,12-22-2026,Yes
+"7653 E Vista Dr","7653 E Vista Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$324.30,12-22-2026,No
+"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$322.06,12-22-2026,No
+"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,No
+"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,No
+"770 N Dodge","T25-001 19 - 770 N Dodge Ave Apt 19","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"2747 E Chipman Rd","Unit 4","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$14.00,12-22-2026,Yes
+"2747 E Chipman Rd","Unit 4","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$105.00,12-22-2026,Yes
+"2747 E Chipman Rd","Unit 4","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"9230 N. 6th St.","9230 N 6th St Apt 9","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$16.75,12-22-2026,Yes
+"9230 N. 6th St.","9230 N 6th St Apt 9","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$70.00,12-22-2026,Yes
+"455 W Kelso St","T25-030 16 - 455 W Kelso St #139","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"455 W Kelso St","T25-030 15 - 455 W Kelso St #138","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"455 W Kelso St","T25-030 20 - 455 W Kelso St #208","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$48.00,12-22-2026,No
+"455 W Kelso St","T25-030 20 - 455 W Kelso St #208","Rosenbaum Realty Group","4326: Month to Month Fee",,"Month to Month Fee for 12/2026",$35.00,12-22-2026,No
+"455 W Kelso St","T25-030 20 - 455 W Kelso St #208","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$210.00,12-22-2026,No
+"455 W Kelso St","T25-030 20 - 455 W Kelso St #208","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,No
+"9669 E Ranch Gate Rd - Casita","9669 E Ranch Gate Rd - Casita","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$65.00,12-22-2026,Yes
+"9669 E Ranch Gate Rd - Casita","9669 E Ranch Gate Rd - Casita","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$13.00,12-22-2026,Yes
+"1925 W Village Dr Units 1-4","1925 W Village Dr Unit 3","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$96.00,12-22-2026,Yes
+"1925 W Village Dr Units 1-4","1925 W Village Dr Unit 3","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$60.00,12-22-2026,Yes
+"1925 W Village Dr Units 1-4","1925 W Village Dr Unit 3","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"16622 W Moreland","16622 W Moreland","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$92.36,12-22-2026,Yes
+"16622 W Moreland","16622 W Moreland","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$60.00,12-22-2026,Yes
+"16622 W Moreland","16622 W Moreland","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1001","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1002","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1003","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1005","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1006","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1007","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1008","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1009","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1010","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1011","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1012","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1013","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1014","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1015","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1016","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1017","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1018","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"1000 W 5th St Units 1001-1019","1000 W 5th St Apt 1019","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$100.00,12-22-2026,No
+"719 N Havasupai Ln","719 N Havasupai Ln","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"T25-042 - 2601 W Broadway Blvd #187","T25-042 - 2601 W Broadway Blvd #187","Rosenbaum Realty Group","43030: Balance Interest Fee",,"Balance Interest Fee for 12/2026",$21.18,12-22-2026,No
+"T25-042 - 2601 W Broadway Blvd #187","T25-042 - 2601 W Broadway Blvd #187","Rosenbaum Realty Group","43029: Collections Surcharge Fee",,"Collections Surcharge Fee for 12/2026",$75.67,12-22-2026,No
+"T26-008 - 3486 W Center Mountain Way","T26-008 - 3486 W Center Mountain Way","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$51.13,12-22-2026,No
+"T26-008 - 3486 W Center Mountain Way","T26-008 - 3486 W Center Mountain Way","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,No
+"Boulder AJ","10552 E Boulder Dr","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"350 W Delano St Units 1 and 2","T25-031 2 - 350 W Delano St #2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$69.12,12-22-2026,No
+"Delano St","T25-032 2 - 352 W Delano St #2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$92.00,12-22-2026,No
+"Delano St","T25-032 2 - 352 W Delano St #2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$125.00,12-22-2026,No
+"Delano St","T25-032 2 - 352 W Delano St #2","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$25.00,12-22-2026,No
+"T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$331.50,12-22-2026,No
+"T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$364.00,12-22-2026,No
+"T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,No
+"T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","4003: Maintenance Coordination Fee",,"Maintenance Coordination Fee for 12/2026",$350.00,12-22-2026,No
+"T26-032 - 5018 E 18th St","T26-032 - 5018 E 18th St","Rosenbaum Realty Group","43038: Lease Protection Fee",,"Lease Protection Fee for 12/2026",$500.00,12-22-2026,No
+"1206 E 11th place","1210 E 11th Pl","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$30.92,12-22-2026,Yes
+"1206 E 11th place","1210 E 11th Pl","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-22-2026,Yes
+"1741 East Pepper Cir","1741 E Pepper Cir Apt 2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$15.00,12-22-2026,Yes
+"1741 East Pepper Cir","1741 E Pepper Cir Apt 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$250.00,12-22-2026,Yes
+"1741 East Pepper Cir","1741 E Pepper Cir Apt 2","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$25.00,12-22-2026,Yes
+"1741 East Pepper Cir","1741 E Pepper Cir Apt 2","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"1741 East Pepper Cir","1741 E Pepper Cir Apt 2","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$65.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$98.22,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$120.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.30,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1016 N Pueblo Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1024 N Pueblo Dr","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$15.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1024 N Pueblo Dr","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$25.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1024 N Pueblo Dr","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1024 N Pueblo Dr","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"Pueblo Dr 9 unit Property","1024 N Pueblo Dr","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$220.00,12-22-2026,Yes
+"1765 E Pepper Circle","1765 E Pepper Circle #4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$103.92,12-22-2026,Yes
+"1765 E Pepper Circle","1765 E Pepper Circle #4","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$80.00,12-22-2026,Yes
+"1765 E Pepper Circle","1765 E Pepper Circle #4","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"1765 E Pepper Circle","1765 E Pepper Circle #4","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$220.00,12-22-2026,Yes
+"1765 E Pepper Circle","1765 E Pepper Circle #4","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$75.00,12-22-2026,Yes
+"235 N 22nd Pl Unit 549","235 N 22nd Pl Unit 549","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$136.24,12-22-2026,No
+"512 E Linda Ave","512 E Linda Ave Apt 4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$90.60,12-22-2026,Yes
+"2266 W Wayland Rd","2266 W Wayland Rd","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"T25-074 - 6633 David","T25-074 - 6633 David","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"1702 E Prince Rd","T25-039 4 - 1702 E Prince Rd #130","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$96.90,12-22-2026,No
+"489 East Redondo Drive","489 East Redondo Drive","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$170.93,12-22-2026,Yes
+"8281 W Sandy Ln","Unit 4","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$77.20,12-22-2026,Yes
+"839 E 5th","839 E 5th St Apt B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$19.00,12-22-2026,Yes
+"839 E 5th","839 E 5th St Apt B","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$26.00,12-22-2026,Yes
+"839 E 5th","839 E 5th St Apt B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"839 E 5th","839 E 5th St Apt B","Rosenbaum Realty Group","43009: Fee For Returned Payment Income",,"Fee For Returned Payment Income for 12/2026",$150.00,12-22-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$23.00,12-22-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$220.00,12-22-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 2","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$27.00,12-22-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 2","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$55.00,12-22-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 2","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"410 E 9th Ave","410 E 9th Ave Apt 2","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"1332 Miller","1332 N Miller Rd Unit B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$33.00,12-22-2026,Yes
+"1332 Miller","1332 N Miller Rd Unit B","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"1332 Miller","1332 N Miller Rd Unit B","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"1332 Miller","1332 N Miller Rd Unit B","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$29.50,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$15.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$140.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","4004: Pet Inspection Income",,"Pet Inspection Income for 12/2026",$95.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$25.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$200.00,12-22-2026,Yes
+"1742 E 6th ave","1742 E 6th Ave","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,Yes
+"446 E 9th Ave",C,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$43.80,12-22-2026,Yes
+"6446 E Alder","6446 E Alder Ave Apt 102","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$22.92,12-22-2026,Yes
+"4650 Caballero St","4650 E Caballero St Apt 2","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$170.00,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$14.92,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$130.00,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$24.98,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","4001: Move in Solution Fee",,"Move in Solution Fee for 12/2026",$85.00,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"4722 E Caballero St","4722 E Caballero St Apt 1","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+Fairfield,"409 E Fairfield St Apt B","Rosenbaum Realty Group","43029: Collections Surcharge Fee",,"Collections Surcharge Fee for 12/2026",$76.10,12-22-2026,Yes
+"733 Morris Cir",1,"Rosenbaum Realty Group","43029: Collections Surcharge Fee",,"Collections Surcharge Fee for 12/2026",$117.50,12-22-2026,Yes
+Palmer,"1502 W Palmer Dr Unit A","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$49.86,12-22-2026,Yes
+Palmer,"1502 W Palmer Dr Unit A","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$200.00,12-22-2026,Yes
+Palmer,"1502 W Palmer Dr Unit A","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$125.00,12-22-2026,Yes
+"822 N 40th Ave","822 N 40th Ave Unit A","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"822 N 40th Ave","822 N 40th Ave Unit A","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"822 N 40th Ave","822 N 40th Ave Unit B","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"822 N 40th Ave","822 N 40th Ave Unit C","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"822 N 40th Ave","822 N 40th Ave Unit D","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"822 N 40th Ave","822 N 40th Ave Unit D","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,No
+"823 N 41st Ave","823 N 41st Ave Unit 3E","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"823 N 41st Ave","823 N 41st Ave Unit 1G","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"823 N 41st Ave","823 N 41st Ave Unit H","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"1714-1720 S Jefferson Ave","1716 S Jefferson Ave","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,No
+"1582 E Wildhorse Pl","1582 E Wildhorse Pl","Rosenbaum Realty Group","43033: Turn over coordination Fee",,"Turn over coordination Fee for 12/2026",$250.00,12-22-2026,Yes
+"3333 W 8th","3333 W 8th St - F01","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"3333 W 8th","3333 W 8th St - G3","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,Yes
+"3333 W 8th","3333 W 8th St - G3","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$150.00,12-22-2026,Yes
+"3333 W 8th","3333 W 8th St - G3","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$374.00,12-22-2026,Yes
+"3333 W 8th","3333 W 8th St - G3","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$1.30,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D04","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$1.30,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D04","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$170.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D04","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$75.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D08","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D08","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$220.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D08","Rosenbaum Realty Group","43014: Re-Lease Admin Fee",,"Re-Lease Admin Fee for 12/2026",$430.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D08","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$150.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D08","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$1.30,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D11","Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$190.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D11","Rosenbaum Realty Group","43022: Serving of 5 Day Notice Income",,"Serving of 5 Day Notice Income for 12/2026",$50.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D12","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$85.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D12","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$150.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D12","Rosenbaum Realty Group","43039: Pet Admin Fee",,"Pet Admin Fee for 12/2026",$374.00,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D12","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$1.30,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D14","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"3333 W 8th St Bld D","3333 W 8th St Bld D - D19","Rosenbaum Realty Group","43014: Re-Lease Admin Fee",,"Re-Lease Admin Fee for 12/2026",$677.76,12-22-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E09","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$61.00,12-22-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$1.30,12-22-2026,Yes
+"3333 W 8th St Bld E","3333 W 8th St Bld E - E05","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$150.00,12-22-2026,Yes
+"854 South San Marcos Drive","854 South San Marcos Drive","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$139.92,12-22-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$200.00,12-22-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$339.00,12-22-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","43038: Lease Protection Fee",,"Lease Protection Fee for 12/2026",$500.00,12-22-2026,Yes
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","4003: Maintenance Coordination Fee",,"Maintenance Coordination Fee for 12/2026",$350.00,12-22-2026,Yes
+"644 S Mesa Dr",648,"Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$102.00,12-22-2026,Yes
+"644 S Mesa Dr",648,"Rosenbaum Realty Group","43012: Late Fee Income",,"Late Fee Income for 12/2026",$140.00,12-22-2026,Yes
+"644 S Mesa Dr",648,"Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$65.00,12-22-2026,Yes
+"644 S Mesa Dr",648,"Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$75.00,12-22-2026,Yes
+"644 S Mesa Dr",648,"Rosenbaum Realty Group","4326: Month to Month Fee",,"Month to Month Fee for 12/2026",$35.00,12-22-2026,Yes
+"644 S Mesa Dr",648,"Rosenbaum Realty Group","43007: Convenience Fee Income",,"Convenience Fee Income for 12/2026",$3.25,12-22-2026,Yes
+"T25-079 - 8478 N Placita De La Manzana","T25-079 - 8478 N Placita De La Manzana","Rosenbaum Realty Group","53038: Management Fee Expense",,"Management Fee Expense for 12/2026",$169.90,12-22-2026,No
+"T25-079 - 8478 N Placita De La Manzana","T25-079 - 8478 N Placita De La Manzana","Rosenbaum Realty Group","43028: Admin Fee",,"Admin Fee for 12/2026",$331.85,12-22-2026,No
+"T25-079 - 8478 N Placita De La Manzana","T25-079 - 8478 N Placita De La Manzana","Rosenbaum Realty Group","4002: Resident Benefit Package",,"Resident Benefit Package for 12/2026",$18.36,12-22-2026,No
+"455 W Kelso St","T25-030 19 - 455 West Kelso Street #206","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","3112281267 12/26","3112281267 7/26",$82.25,12-22-2026,Yes
+"455 W Kelso St","T25-030 19 - 455 West Kelso Street #206","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","3112281267 12/26","3112281267 8/26",$95.85,12-22-2026,Yes
+"455 W Kelso St","T25-030 19 - 455 West Kelso Street #206","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","3112281267 12/26","3112281267 9/26",$71.41,12-22-2026,Yes
+"455 W Kelso St","T25-030 19 - 455 West Kelso Street #206","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","3112281267 12/26","3112281267 10/26",$43.91,12-22-2026,Yes
+"455 W Kelso St","T25-030 19 - 455 West Kelso Street #206","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","3112281267 12/26","3112281267 11/26",$39.31,12-22-2026,Yes
+"T25-061 - 2730 N Eastgate Dr #1","T25-061 - 2730 N Eastgate Dr #1","TEP - Tucson Electric Power Company","59501: Electric Utility Expense","2929326526 12/26","2929326526 12/26",$98.94,12-22-2026,Yes
+"7321 E Coronado Rd","7321 E Coronado Rd","Desert City Pools LLC","54011: Pool Maintenance/Repair",1304325,"Bill for pool maintenance",$564.00,12-18-2026,Yes
+"7321 E Coronado Rd","7321 E Coronado Rd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304325,"Markup: Bill for pool maintenance",$56.40,12-18-2026,Yes
+"7321 E Coronado Rd","7321 E Coronado Rd","Desert City Pools LLC","54011: Pool Maintenance/Repair",1304326,"Bill for pool maintenance",$65.00,12-10-2026,Yes
+"7321 E Coronado Rd","7321 E Coronado Rd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304326,"Markup: Bill for pool maintenance",$6.50,12-10-2026,Yes
+"21274 E. Roundup Way","21274 E. Roundup Way","Five Star Carpet Cleaning","53502: Carpet replacement Exp",1304430,"bill for carpet repair/replacement","$1,783.60",12-08-2026,No
+"21274 E. Roundup Way","21274 E. Roundup Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304430,"Markup: bill for carpet repair/replacement",$178.36,12-08-2026,No
+"T25-088 - 6229 E Fairmount","T25-088 - 6229 E Fairmount","Cool Command","54005: Roof repair Exp",1304449,"Bill for Roof Is Leaking",$211.12,12-15-2026,No
+"T25-088 - 6229 E Fairmount","T25-088 - 6229 E Fairmount","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304449,"Markup: Bill for Roof Is Leaking",$21.11,12-15-2026,No
+"19009 N 6th St","19009 N 6th St","Dante Dimas","55000: Landscaping Expense",1304453,"Landscaping front/back and trash out",$216.00,12-18-2026,No
+"19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304453,"Markup: Landscaping front/back and trash out",$21.60,12-18-2026,No
+"2647 S Stewart","2647 S Stewart","Sparkly Spaces LLC","51504: Deep Cleaning Exp",1304455,"Bill for Deep cleaning for 12/14 after 10 am",$454.00,12-19-2026,No
+"2647 S Stewart","2647 S Stewart","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304455,"Markup: Bill for Deep cleaning for 12/14 after 10 am",$45.40,12-19-2026,No
+"Pueblo Dr 9 unit Property","1006 N Pueblo Dr","SALLY'S APPLIANCE","50757: New Stove",1304467,"A white con 5 twe, Sally's, delivay-Instal NICES LLC",$398.64,12-16-2026,No
+"Pueblo Dr 9 unit Property","1006 N Pueblo Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304467,"Markup: A white con 5 twe, Sally's, delivay-Instal NICES LLC",$39.86,12-16-2026,No
+"3058 East Michelle Way","3058 East Michelle Way","Apartment Resurfacing","58001: General Plumbing Exp",1304471,"bill for tub resurfacing",$480.00,12-15-2026,No
+"3058 East Michelle Way","3058 East Michelle Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304471,"Markup: bill for tub resurfacing",$48.00,12-15-2026,No
+"Delano St",,"City of Tucson","59506: Water Utility Expense","1393947-555578 12/26","1393947-555578 12/26",$184.34,12-09-2026,Yes
+"Delano St",,"City of Tucson","59503: Sewer Utility Expense","1393947-555578 12/26","1393947-555578 12/26",$116.30,12-09-2026,Yes
+"Delano St",,"City of Tucson","59504: Trash Utility Expense","1393947-555578 12/26","1393947-555578 12/26",$21.46,12-09-2026,Yes
+"350 W Delano St Units 1 and 2",,"City of Tucson","59504: Trash Utility Expense","1393947-591428 12/26","1393947-591428 12/26",$139.20,12-09-2026,Yes
+"845 N Date","845 N Date Apt 1","Boyd Brothers Renovation","59249: Turn over",1304496,"Bill for TURNOVER WORK","$2,988.44",12-18-2026,Yes
+"845 N Date","845 N Date Apt 1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304496,"Markup: Bill for TURNOVER WORK",$597.69,12-18-2026,Yes
+"Delano St","T25-033 1 - 354 W Delano St #1","City of Tucson","59506: Water Utility Expense","1030839-555580 12/26","1030839-555580 12/26",$28.11,12-09-2026,Yes
+"Delano St","T25-033 1 - 354 W Delano St #1","City of Tucson","59503: Sewer Utility Expense","1030839-555580 12/26","1030839-555580 12/26",$21.23,12-09-2026,Yes
+"Delano St","T25-033 1 - 354 W Delano St #1","City of Tucson","59504: Trash Utility Expense","1030839-555580 12/26","1030839-555580 12/26",$3.89,12-09-2026,Yes
+"9013 W Oneida Dr","9013 W Oneida Dr","Boyd Brothers Renovation","59249: Turn over",1304497,"Bill for TURNOVER WORK","$2,957.58",12-17-2026,No
+"9013 W Oneida Dr","9013 W Oneida Dr","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304497,"Markup: Bill for TURNOVER WORK",$295.76,12-17-2026,No
+"3611 E Glenn St",,"City of Tucson","59506: Water Utility Expense","1393947-124040 12/26","1393947-124040 12/26",$219.01,12-08-2026,Yes
+"3611 E Glenn St",,"City of Tucson","59503: Sewer Utility Expense","1393947-124040 12/26","1393947-124040 12/26",$158.13,12-08-2026,Yes
+"3611 E Glenn St",,"City of Tucson","59504: Trash Utility Expense","1393947-124040 12/26","1393947-124040 12/26",$26.23,12-08-2026,Yes
+"T25-005 - 1707 N Village Dr","T25-005 - 1707 N Village Dr","City of Tucson","59506: Water Utility Expense","1393947-135400 12/26","1393947-135400 12/26",$204.85,12-08-2026,Yes
+"T25-005 - 1707 N Village Dr","T25-005 - 1707 N Village Dr","City of Tucson","59503: Sewer Utility Expense","1393947-135400 12/26","1393947-135400 12/26",$93.48,12-08-2026,Yes
+"T25-005 - 1707 N Village Dr","T25-005 - 1707 N Village Dr","City of Tucson","59504: Trash Utility Expense","1393947-135400 12/26","1393947-135400 12/26",$25.64,12-08-2026,Yes
+"15547 S Moon Valley Rd","Unit 3","Boyd Brothers Renovation","59249: Turn over",1304507,"Bill for TURNOVER WORK","$1,206.70",12-22-2026,Yes
+"15547 S Moon Valley Rd","Unit 3","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304507,"Markup: Bill for TURNOVER WORK",$120.67,12-22-2026,Yes
+"T25-002 - 1701 North Village Drive","T25-002 - 1701 North Village Drive","City of Tucson","59506: Water Utility Expense","1393947-135402 12/26","1393947-135402 12/26",$65.41,12-08-2026,Yes
+"T25-002 - 1701 North Village Drive","T25-002 - 1701 North Village Drive","City of Tucson","59503: Sewer Utility Expense","1393947-135402 12/26","1393947-135402 12/26",$28.83,12-08-2026,Yes
+"T25-002 - 1701 North Village Drive","T25-002 - 1701 North Village Drive","City of Tucson","59504: Trash Utility Expense","1393947-135402 12/26","1393947-135402 12/26",$162.92,12-08-2026,Yes
+"19009 N 6th St","19009 N 6th St","Boyd Brothers Renovation","59249: Turn over",1304513,"Bill for TURNOVER WORK","$1,111.98",12-22-2026,No
+"19009 N 6th St","19009 N 6th St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304513,"Markup: Bill for TURNOVER WORK",$111.20,12-22-2026,No
+Allen,"320 S Allen","Rosenbaum Realty Group","6300: Lease Break Fee",,"Lease Break Fee - 50%","$1,243.75",12-22-2026,No
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Boyd Brothers Renovation","59249: Turn over",1304517,"Bill for TURNOVER WORK","$1,504.96",12-22-2026,No
+"9933 East Hidden Treasure Court","9933 East Hidden Treasure Court","Rosenbaum Realty Group","6600: Vendor Markup Expense",1304517,"Markup: Bill for TURNOVER WORK",$150.50,12-22-2026,No
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","City of Tucson","59506: Water Utility Expense","1393947-135398 11/26","1393947-135398 11/26",$84.79,12-01-2026,Yes
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","City of Tucson","59503: Sewer Utility Expense","1393947-135398 11/26","1393947-135398 11/26",$30.73,12-01-2026,Yes
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","City of Tucson","59504: Trash Utility Expense","1393947-135398 11/26","1393947-135398 11/26",$11.53,12-01-2026,Yes
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","City of Tucson","59506: Water Utility Expense","1393947-135398 12/26","1393947-135398 12/26",$84.79,12-08-2026,Yes
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","City of Tucson","59503: Sewer Utility Expense","1393947-135398 12/26","1393947-135398 12/26",$30.73,12-08-2026,Yes
+"T25-009 - 1715 N Village Dr","T25-009 - 1715 N Village Dr","City of Tucson","59504: Trash Utility Expense","1393947-135398 12/26","1393947-135398 12/26",$11.53,12-08-2026,Yes
+"2747 E Chipman Rd",,"City of Phoenix","59506: Water Utility Expense","5867400943 12/26","5867400943 12/26",$41.23,12-16-2026,Yes
+"2747 E Chipman Rd",,"City of Phoenix","59503: Sewer Utility Expense","5867400943 12/26","5867400943 12/26",$59.14,12-16-2026,Yes
+"2747 E Chipman Rd",,"City of Phoenix","59504: Trash Utility Expense","5867400943 12/26","5867400943 12/26",$169.48,12-16-2026,Yes
+"4603 East Jones Avenue","4603 East Jones Avenue","City of Phoenix","59506: Water Utility Expense","7802824728 12/26","7802824728 12/26",$24.98,12-17-2026,Yes
+"4603 East Jones Avenue","4603 East Jones Avenue","City of Phoenix","59503: Sewer Utility Expense","7802824728 12/26","7802824728 12/26",$22.72,12-17-2026,Yes
+"4603 East Jones Avenue","4603 East Jones Avenue","City of Phoenix","59504: Trash Utility Expense","7802824728 12/26","7802824728 12/26",$42.37,12-17-2026,Yes
+"918 1st ave",,"City of Phoenix","59506: Water Utility Expense","0391381973 12/26","0391381973 12/26",$89.94,12-16-2026,Yes
+"918 1st ave",,"City of Phoenix","59503: Sewer Utility Expense","0391381973 12/26","0391381973 12/26",$41.30,12-16-2026,Yes
+"918 1st ave",,"City of Phoenix","59504: Trash Utility Expense","0391381973 12/26","0391381973 12/26",$84.74,12-16-2026,Yes
+"3313 W Harmont Dr",,"City of Phoenix","59506: Water Utility Expense","5476082659 12/26","5476082659 12/26",$162.63,12-16-2026,No
+"3313 W Harmont Dr",,"City of Phoenix","59503: Sewer Utility Expense","5476082659 12/26","5476082659 12/26",$53.13,12-16-2026,No
+"3313 W Harmont Dr",,"City of Phoenix","59504: Trash Utility Expense","5476082659 12/26","5476082659 12/26",$169.48,12-16-2026,No
+"960 N Jay St","960 N Jay St Apt A",APS,"59501: Electric Utility Expense","3717961041 11/26","3717961041 11/26",$18.77,12-01-2026,Yes
+"3333 W 8th",,"City of Safford","59506: Water Utility Expense","81.431.01 12/26","81.431.01 12/26",$238.48,12-21-2026,Yes
+"3333 W 8th St Units A-F",,"City of Safford","59506: Water Utility Expense","81.430.02 12/26","81.430.02 12/26","$1,448.10",12-23-2026,Yes
+"T25-036 5 - 2145 N Bell Ave","T25-036 5 - 2145 N Bell Ave","City of Tucson","59506: Water Utility Expense","1393947-136412 12/26","1393947-136412 12/26",$24.38,12-03-2026,Yes
+"T25-036 5 - 2145 N Bell Ave","T25-036 5 - 2145 N Bell Ave","City of Tucson","59503: Sewer Utility Expense","1393947-136412 12/26","1393947-136412 12/26",$17.42,12-03-2026,Yes
+"T25-036 5 - 2145 N Bell Ave","T25-036 5 - 2145 N Bell Ave","City of Tucson","59504: Trash Utility Expense","1393947-136412 12/26","1393947-136412 12/26",$30.16,12-03-2026,Yes
+"Pueblo Dr 9 unit Property","1008 N Pueblo Dr",APS,"59501: Electric Utility Expense","9999671962 12/26","9999671962 12/26",$27.81,12-16-2026,Yes
+"8888 West Swansea Drive","8888 West Swansea Drive",APS,"59501: Electric Utility Expense","1493590313 11/26","1493590313 11/26",$42.14,12-01-2026,Yes
+"4002-4004 S Lundy Ave",,"City of Tucson","59506: Water Utility Expense","1393947-251012 11/26","1393947-251012 11/26",$58.08,12-01-2026,Yes
+"4002-4004 S Lundy Ave",,"City of Tucson","59503: Sewer Utility Expense","1393947-251012 11/26","1393947-251012 11/26",$36.44,12-01-2026,Yes
+"4002-4004 S Lundy Ave",,"City of Tucson","59504: Trash Utility Expense","1393947-251012 11/26","1393947-251012 11/26",$99.87,12-01-2026,Yes
+"T25-037 2 - 4650 East 17th Street",,"City of Tucson","59506: Water Utility Expense","1393947-333214 12/26","1393947-333214 12/26",$24.38,12-18-2026,Yes
+"T25-037 2 - 4650 East 17th Street",,"City of Tucson","59503: Sewer Utility Expense","1393947-333214 12/26","1393947-333214 12/26",$17.42,12-18-2026,Yes
+"T25-037 2 - 4650 East 17th Street",,"City of Tucson","59504: Trash Utility Expense","1393947-333214 12/26","1393947-333214 12/26",$30.16,12-18-2026,Yes
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln",Junkernaut,"51503: Trash out Exp",1305384,"Bill for Trash removal as soon as possible",$108.00,12-23-2026,No
+"2756 E Rakestraw Ln","2756 E Rakestraw Ln","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305384,"Markup: Bill for Trash removal as soon as possible",$10.80,12-23-2026,No
+"T25-062 - 2730 N East Gate Dr #2","T25-062 - 2730 N East Gate Dr #2","ROSANO'S SALES AND SERVICE LLC","50755: Refridgerator Repair Exp",1305270,"bill for refrigerator is not cooling",$294.72,12-18-2026,No
+"T25-062 - 2730 N East Gate Dr #2","T25-062 - 2730 N East Gate Dr #2","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305270,"Markup: bill for refrigerator is not cooling",$29.47,12-18-2026,No
+"1241 E Kenwood St","1241 E Kenwood St","Tropical Air","54007: Repairs Exp",1305305,"bill for heater is not heating",$293.00,12-23-2026,No
+"1241 E Kenwood St","1241 E Kenwood St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305305,"Markup: bill for heater is not heating",$29.30,12-23-2026,No
+"845 N Date","845 N Date Apt 1","Dante Dimas","51503: Trash out Exp",1305317,"bill for trash removal",$85.00,12-21-2026,No
+"845 N Date","845 N Date Apt 1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305317,"Markup: bill for trash removal",$8.50,12-21-2026,No
+"1241 E Kenwood St","1241 E Kenwood St","Severe Electric LLC","52500: Electrical Expense",1305330,"bill for electrical overload on the light",$325.00,12-16-2026,No
+"1241 E Kenwood St","1241 E Kenwood St","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305330,"Markup: bill for electrical overload on the light",$32.50,12-16-2026,No
+"6440 Alder",,"Tropical Air","54007: Repairs Exp",1305335,"bill for heater is not heating",$254.35,12-23-2026,No
+"6440 Alder",,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1305335,"Markup: bill for heater is not heating",$25.44,12-23-2026,No
+Palmer,B,Junkernaut,"51503: Trash out Exp",1305338,"Bill for TRASH REMOVAL BEFORE 12/18",$660.00,12-20-2026,No
+Palmer,B,"Rosenbaum Realty Group","6600: Vendor Markup Expense",1305338,"Markup: Bill for TRASH REMOVAL BEFORE 12/18",$66.00,12-20-2026,No
+"25873 W. Miami Street","25873 W. Miami Street","Plumbing Vine","54007: Repairs Exp",1305340,"Bill for Vacuum Breaker Estimate",$686.00,12-23-2026,No
+"25873 W. Miami Street","25873 W. Miami Street","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305340,"Markup: Bill for Vacuum Breaker Estimate",$68.60,12-23-2026,No
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Tropical Air","54007: Repairs Exp",1305345,"bill for heater is not heating",$250.00,12-23-2026,No
+"24347 N Oasis Blvd","24347 N Oasis Blvd","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305345,"Markup: bill for heater is not heating",$25.00,12-23-2026,No
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Satisfied Plumbing LLC","58006: Toilet repair Exp",1305350,"bill for my toilet is not flushing",$260.00,12-23-2026,No
+"8580 W Monaco Blvd.","8580 W Monaco Blvd Apt B","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305350,"Markup: bill for my toilet is not flushing",$26.00,12-23-2026,No
+"845 N Date","845 N Date Apt 3","Dante Dimas","55004: Landscaping One Time",1305351,"Bill for Landscaping One Time Service",$154.00,12-21-2026,No
+"845 N Date","845 N Date Apt 3","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305351,"Markup: Bill for Landscaping One Time Service",$15.40,12-21-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 20","Kendall Plumbing","58015: Replaced Water Heater",1305355,"bill for replace/repair water heater",$160.00,12-17-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 20","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305355,"Markup: bill for replace/repair water heater",$16.00,12-17-2026,No
+"845 N Date","845 N Date Apt 1","Arise Plumbing","58005: toilet flange replacement Exp",1305359,"Bill for Estimate to replace the flange in the toilet and re install it.",$300.00,12-18-2026,No
+"845 N Date","845 N Date Apt 1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305359,"Markup: Bill for Estimate to replace the flange in the toilet and re install it.",$30.00,12-18-2026,No
+"9230 N. 6th St.","9230 N 6th St Apt 1","Arise Plumbing","58015: Replaced Water Heater",1305363,"Water heater, Code violations","$2,100.00",12-22-2026,No
+"9230 N. 6th St.","9230 N 6th St Apt 1","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305363,"Markup: Water heater, Code violations",$210.00,12-22-2026,No
+"T26-044 - 6912 W Star Garden Way","T26-044 - 6912 W Star Garden Way","Desert Ground Solutions","54007: Repairs Exp",1305360,"Bill for Power Washing the Garage and Driveway",$200.00,12-21-2026,No
+"T26-044 - 6912 W Star Garden Way","T26-044 - 6912 W Star Garden Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305360,"Markup: Bill for Power Washing the Garage and Driveway",$20.00,12-21-2026,No
+"97th Place","97th Place","Arise Plumbing","58000: Plumbing Expense",1305368,"Clogged drain, Delta shower cartridge replacement",$465.00,12-22-2026,No
+"97th Place","97th Place","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305368,"Markup: Clogged drain, Delta shower cartridge replacement",$46.50,12-22-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 13","Plumbing Vine","54000: General Construction Expense",1305370,"Bill for Structural Damage To Home",$125.00,12-23-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 13","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305370,"Markup: Bill for Structural Damage To Home",$12.50,12-23-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 13","Tropical Air","54007: Repairs Exp",1305374,"bill for heater is not heating",$210.00,12-23-2026,No
+"410 E 9th Ave","410 E 9th Ave Apt 13","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305374,"Markup: bill for heater is not heating",$21.00,12-23-2026,No
+"1702 E 6th Ave","1708 E 6th Ave","Tropical Air","54007: Repairs Exp",1305379,"bill for heater is not heating",$152.00,12-23-2026,No
+"1702 E 6th Ave","1708 E 6th Ave","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305379,"Markup: bill for heater is not heating",$15.20,12-23-2026,No
+"1582 E Wildhorse Pl","1582 E Wildhorse Pl","Leo Landscaping","53010: HOA Exp",1305383,"bill for HOA violation",$580.00,12-22-2026,No
+"1582 E Wildhorse Pl","1582 E Wildhorse Pl","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305383,"Markup: bill for HOA violation",$58.00,12-22-2026,No
+"T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","Desert Ground Solutions","55004: Landscaping One Time",1305343,"Bill for 1X backyard clean up",$120.00,12-17-2026,No
+"T25-082 - 10237 E Desert Crossings Way","T25-082 - 10237 E Desert Crossings Way","Rosenbaum Realty Group","6600: Vendor Markup Expense",1305343,"Markup: Bill for 1X backyard clean up",$12.00,12-17-2026,No
+"3360 W Madera Dr","3360 W Madera Dr",APS,"59501: Electric Utility Expense","2438255292 12/26","2438255292 12/26",$29.37,12-17-2026,Yes
+Totals,,,,,,"$376,787.17",,
